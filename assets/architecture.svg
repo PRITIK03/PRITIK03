@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="322" viewBox="0 0 1000 322" role="img" aria-labelledby="title desc">
+  <title id="title">How I design AI services</title>
+  <desc id="desc">I split and embed text for FAISS retrieval and LLM generation, or extract image features with VGG16 for SVM classification. I serve predictions with FastAPI or Flask and monitor latency and errors on AWS.</desc>
+  <style>
+    .flow { stroke-dasharray: 10 90; animation: pass 5s ease-in-out infinite; }
+    .photo { animation-delay: -2.5s; }
+    .response { animation: pass 2.5s ease-in-out infinite; animation-delay: -1.45s; }
+    @media (max-width: 570px) {
+      .stage { font-size: 31px; }
+      .detail { font-size: 26px; }
+    }
+    @keyframes pass {
+      0% { stroke-dashoffset: 10; opacity: 0; }
+      8%, 56% { opacity: 1; }
+      66%, 100% { stroke-dashoffset: -90; opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .flow { animation: none; opacity: 0; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="text"><stop stop-color="#00F5D4"/><stop offset="1" stop-color="#808BFF"/></linearGradient>
+    <linearGradient id="vision"><stop stop-color="#A855F7"/><stop offset="1" stop-color="#808BFF"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#6366F1" stop-opacity=".22"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+    <path id="rag" pathLength="100" d="M103 56H424C518 56 494 126 580 126H626"/>
+    <path id="cv" pathLength="100" d="M103 202H424C518 202 494 126 580 126H626"/>
+    <path id="out" pathLength="100" d="M626 126H878"/>
+  </defs>
+  <rect width="1000" height="322" rx="19" fill="#0B0F19"/>
+  <ellipse cx="633" cy="126" rx="211" ry="157" fill="url(#glow)"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke-width="2.5" opacity=".76">
+      <use xlink:href="#rag" stroke="url(#text)"/>
+      <use xlink:href="#cv" stroke="url(#vision)"/>
+      <use xlink:href="#out" stroke="#818CF8"/>
+    </g>
+    <g stroke-width="4.5">
+      <use xlink:href="#rag" class="flow" stroke="#AAFFF4"/>
+      <use xlink:href="#cv" class="flow photo" stroke="#EAC3FF"/>
+      <use xlink:href="#out" class="flow response" stroke="#C6DCFF"/>
+    </g>
+    <g stroke-width="3">
+      <path stroke="#00F5D4" d="M213 49L221 56L213 63"/>
+      <path stroke="#C583FF" d="M213 195L221 202L213 209"/>
+      <path stroke="#9BA6FF" d="M556 119L564 126L556 133M748 119L756 126L748 133"/>
+    </g>
+    <g stroke-width="2.5">
+      <g transform="translate(103 56)" stroke="#00F5D4">
+        <circle r="31" fill="#0D242E"/>
+        <path d="M-12 -16H3L12 -7V16H-12ZM3 -16V-7H12M-6 0H6M-6 7H3"/>
+      </g>
+      <g transform="translate(332 56)" stroke="#00F5D4">
+        <circle r="31" fill="#0D242E"/>
+        <ellipse cx="-3" cy="-10" rx="13" ry="5"/>
+        <path d="M-16 -10V8C-16 12 -9 14 -4 14M10 -10V-4M-16 -1Q-12 4 -3 4"/>
+        <circle cx="7" cy="7" r="7"/><path d="M12 12L18 18"/>
+      </g>
+      <g transform="translate(103 202)" stroke="#C583FF">
+        <circle r="31" fill="#241737"/>
+        <rect x="-16" y="-13" width="32" height="26" rx="3"/>
+        <path d="M-15 10L-3 -1L3 4L9 -2L16 6"/><circle cx="-7" cy="-5" r="2.4"/>
+      </g>
+      <g transform="translate(332 202)" stroke="#C583FF">
+        <circle r="31" fill="#241737"/>
+        <path d="M0 -15L18 -6L0 3L-18 -6ZM-18 1L0 10L18 1M-18 8L0 17L18 8"/>
+      </g>
+      <g transform="translate(626 126)" stroke="#A7B3FF">
+        <circle r="41" opacity=".32"/>
+        <circle r="33" fill="#1F254B"/>
+        <path d="M-9 -8L-18 0L-9 8M9 -8L18 0L9 8M4 -14L-4 14"/>
+      </g>
+      <g transform="translate(878 126)" stroke="#A7B3FF">
+        <circle r="33" fill="#1D2144"/>
+        <path d="M-10 11H12A8 8 0 0 0 12 -5A13 13 0 0 0 -13 -4A8 8 0 0 0 -10 11Z"/>
+        <path stroke="#00F5D4" d="M-11 3H-7L-4 -4L1 6L4 0H10"/>
+      </g>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
+    <g class="stage" font-weight="700" font-size="26" fill="#EFF5FF">
+      <text x="103" y="119">Documents</text>
+      <text x="332" y="119">Agentic RAG</text>
+      <text x="103" y="265">Images</text>
+      <text x="332" y="265">Vision model</text>
+      <text x="626" y="202">Inference API</text>
+      <text x="878" y="202">AWS</text>
+    </g>
+    <g class="detail" font-size="22" fill="#B4C6E7">
+      <text x="103" y="148">Split + embed</text>
+      <text x="332" y="148">FAISS + LLM</text>
+      <text x="103" y="294">Resize + scale</text>
+      <text x="332" y="294">VGG16 + SVM</text>
+      <text x="626" y="232">FastAPI / Flask</text>
+      <text x="878" y="232">Latency + errors</text>
+    </g>
+  </g>
+</svg>

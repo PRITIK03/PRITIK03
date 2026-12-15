@@ -1,0 +1,10 @@
+{
+  "type": "normal",
+  "fileName": "skyline.svg",
+  "backgroundColor": "#0B0F19",
+  "foregroundColor": "#E7F0FF",
+  "strongColor": "#00F5D4",
+  "weakColor": "#AEBCDA",
+  "radarColor": "#A855F7",
+  "contribColors": ["#253150", "#5354B9", "#A855F7", "#50ACFF", "#00F5D4"]
+}

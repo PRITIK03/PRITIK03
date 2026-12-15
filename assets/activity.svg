@@ -1,0 +1,462 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="596" viewBox="0 0 1280 596" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity from 2025-12-14 to 2026-12-15</title>
+<desc id="desc">1,125 contributions over 289 active days. Streaks cover this calendar. Language shares are by bytes across public, non-fork repositories.</desc>
+<style>
+text { font: 26px "Segoe UI", Arial, sans-serif; fill: #BDCAE5; }
+.heading { font-weight: 700; font-size: 31px; fill: #F0F6FF; }
+.value { text-anchor: end; font-weight: 700; fill: #F0F6FF; }
+@media (prefers-reduced-motion: no-preference) {
+  .light { animation: pass 13s cubic-bezier(.35, 0, .65, 1) -2s infinite; }
+}
+@keyframes pass {
+  0% { transform: translateX(0); }
+  72%,100% { transform: translateX(1800px); }
+}
+@media (max-width: 570px) {
+  text { font-size: 33px; }
+  .heading { font-size: 37px; }
+}
+.cont-top-0 { fill: rgb(37, 49, 80); }
+.cont-left-0 { fill: rgb(31, 41, 67); }
+.cont-right-0 { fill: rgb(26, 34, 56); }
+.cont-top-1 { fill: rgb(83, 84, 185); }
+.cont-left-1 { fill: rgb(69, 70, 155); }
+.cont-right-1 { fill: rgb(58, 59, 130); }
+.cont-top-2 { fill: rgb(168, 85, 247); }
+.cont-left-2 { fill: rgb(141, 71, 207); }
+.cont-right-2 { fill: rgb(118, 59, 173); }
+.cont-top-3 { fill: rgb(80, 172, 255); }
+.cont-left-3 { fill: rgb(67, 144, 213); }
+.cont-right-3 { fill: rgb(56, 120, 179); }
+.cont-top-4 { fill: rgb(0, 245, 212); }
+.cont-left-4 { fill: rgb(0, 205, 177); }
+.cont-right-4 { fill: rgb(0, 172, 148); }
+</style>
+<rect width="1280" height="596" rx="22" fill="#0B0F19"/>
+<path d="M426 41V207M853 41V207" stroke="#29334F" stroke-width="2"/>
+<g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="#00F5D4" d="M47 58H55L61 40L70 68L76 51H84"/>
+  <path stroke="#969CFF" d="M490 37L474 57H488L484 71L505 49H490Z"/>
+  <path stroke="#C587FF" d="M906 45L895 55L906 65M923 45L934 55L923 65M919 39L910 71"/>
+</g>
+<text class="heading" x="100" y="65">GitHub stats</text>
+<text class="heading" x="522" y="65">Streaks</text>
+<text class="heading" x="951" y="65">Top languages</text>
+<text x="48" y="113">Contributions</text><text class="value" x="383" y="113">1,125</text>
+<text x="48" y="156">Source repos</text><text class="value" x="383" y="156">32</text>
+<text x="48" y="199">Stars / forks</text><text class="value" x="383" y="199">5 / 7</text>
+<text x="472" y="113">Current</text><text class="value" x="807" y="113">206 d</text>
+<text x="472" y="156">Longest</text><text class="value" x="807" y="156">206 d</text>
+<text x="472" y="199">Active days</text><text class="value" x="807" y="199">289</text>
+<text x="896" y="113">Python</text><text class="value" x="1231" y="113">39.5%</text>
+<text x="896" y="156">TypeScript</text><text class="value" x="1231" y="156">19.3%</text>
+<text x="896" y="199">JavaScript</text><text class="value" x="1231" y="199">17.4%</text>
+<defs>
+<g id="day0"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-0" /><rect stroke="none" x="0" y="0" width="18" height="2.6" transform="skewY(30) scale(1 1.15)" class="cont-left-0" /><rect stroke="none" x="0" y="0" width="18" height="2.6" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-0" /></g></g>
+<g id="day1"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-1" /><rect stroke="none" x="0" y="0" width="18" height="10.17" transform="skewY(30) scale(1 1.15)" class="cont-left-1" /><rect stroke="none" x="0" y="0" width="18" height="10.17" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-1" /></g></g>
+<g id="day2"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-1" /><rect stroke="none" x="0" y="0" width="18" height="5.24" transform="skewY(30) scale(1 1.15)" class="cont-left-1" /><rect stroke="none" x="0" y="0" width="18" height="5.24" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-1" /></g></g>
+<g id="day3"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-2" /><rect stroke="none" x="0" y="0" width="18" height="16.81" transform="skewY(30) scale(1 1.15)" class="cont-left-2" /><rect stroke="none" x="0" y="0" width="18" height="16.81" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-2" /></g></g>
+<g id="day4"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-3" /><rect stroke="none" x="0" y="0" width="18" height="29.72" transform="skewY(30) scale(1 1.15)" class="cont-left-3" /><rect stroke="none" x="0" y="0" width="18" height="29.72" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-3" /></g></g>
+<g id="day5"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-1" /><rect stroke="none" x="0" y="0" width="18" height="7.76" transform="skewY(30) scale(1 1.15)" class="cont-left-1" /><rect stroke="none" x="0" y="0" width="18" height="7.76" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-1" /></g></g>
+<g id="day6"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-2" /><rect stroke="none" x="0" y="0" width="18" height="14.68" transform="skewY(30) scale(1 1.15)" class="cont-left-2" /><rect stroke="none" x="0" y="0" width="18" height="14.68" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-2" /></g></g>
+<g id="day7"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-1" /><rect stroke="none" x="0" y="0" width="18" height="12.47" transform="skewY(30) scale(1 1.15)" class="cont-left-1" /><rect stroke="none" x="0" y="0" width="18" height="12.47" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-1" /></g></g>
+<g id="day8"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-3" /><rect stroke="none" x="0" y="0" width="18" height="24.56" transform="skewY(30) scale(1 1.15)" class="cont-left-3" /><rect stroke="none" x="0" y="0" width="18" height="24.56" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-3" /></g></g>
+<g id="day9"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-3" /><rect stroke="none" x="0" y="0" width="18" height="26.33" transform="skewY(30) scale(1 1.15)" class="cont-left-3" /><rect stroke="none" x="0" y="0" width="18" height="26.33" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-3" /></g></g>
+<g id="day10"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-3" /><rect stroke="none" x="0" y="0" width="18" height="28.05" transform="skewY(30) scale(1 1.15)" class="cont-left-3" /><rect stroke="none" x="0" y="0" width="18" height="28.05" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-3" /></g></g>
+<g id="day11"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-2" /><rect stroke="none" x="0" y="0" width="18" height="18.85" transform="skewY(30) scale(1 1.15)" class="cont-left-2" /><rect stroke="none" x="0" y="0" width="18" height="18.85" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-2" /></g></g>
+<g id="day12"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-2" /><rect stroke="none" x="0" y="0" width="18" height="20.82" transform="skewY(30) scale(1 1.15)" class="cont-left-2" /><rect stroke="none" x="0" y="0" width="18" height="20.82" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-2" /></g></g>
+<g id="day13"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-2" /><rect stroke="none" x="0" y="0" width="18" height="22.72" transform="skewY(30) scale(1 1.15)" class="cont-left-2" /><rect stroke="none" x="0" y="0" width="18" height="22.72" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-2" /></g></g>
+<g id="day14"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-4" /><rect stroke="none" x="0" y="0" width="18" height="35.92" transform="skewY(30) scale(1 1.15)" class="cont-left-4" /><rect stroke="none" x="0" y="0" width="18" height="35.92" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-4" /></g></g>
+<g id="day15"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-4" /><rect stroke="none" x="0" y="0" width="18" height="37.36" transform="skewY(30) scale(1 1.15)" class="cont-left-4" /><rect stroke="none" x="0" y="0" width="18" height="37.36" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-4" /></g></g>
+<g id="day16"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-4" /><rect stroke="none" x="0" y="0" width="18" height="45.3" transform="skewY(30) scale(1 1.15)" class="cont-left-4" /><rect stroke="none" x="0" y="0" width="18" height="45.3" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-4" /></g></g>
+<g id="day17"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-4" /><rect stroke="none" x="0" y="0" width="18" height="44.06" transform="skewY(30) scale(1 1.15)" class="cont-left-4" /><rect stroke="none" x="0" y="0" width="18" height="44.06" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-4" /></g></g>
+<g id="day18"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-4" /><rect stroke="none" x="0" y="0" width="18" height="51.13" transform="skewY(30) scale(1 1.15)" class="cont-left-4" /><rect stroke="none" x="0" y="0" width="18" height="51.13" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-4" /></g></g>
+<g id="day19"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-4" /><rect stroke="none" x="0" y="0" width="18" height="38.77" transform="skewY(30) scale(1 1.15)" class="cont-left-4" /><rect stroke="none" x="0" y="0" width="18" height="38.77" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-4" /></g></g>
+<g id="day20"><g><rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-4" /><rect stroke="none" x="0" y="0" width="18" height="32.91" transform="skewY(30) scale(1 1.15)" class="cont-left-4" /><rect stroke="none" x="0" y="0" width="18" height="32.91" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-4" /></g></g>
+</defs>
+<g id="skyline" transform="matrix(1 -.435 0 1 22 202)">
+<use xlink:href="#day0" transform="translate(140 154.18)"/>
+<use xlink:href="#day0" transform="translate(120 165.73)"/>
+<use xlink:href="#day0" transform="translate(100 177.27)"/>
+<use xlink:href="#day0" transform="translate(80 188.82)"/>
+<use xlink:href="#day0" transform="translate(60 200.37)"/>
+<use xlink:href="#day0" transform="translate(40 211.91)"/>
+<use xlink:href="#day0" transform="translate(20 223.46)"/>
+<use xlink:href="#day0" transform="translate(160 165.73)"/>
+<use xlink:href="#day0" transform="translate(140 177.27)"/>
+<use xlink:href="#day0" transform="translate(120 188.82)"/>
+<use xlink:href="#day0" transform="translate(100 200.37)"/>
+<use xlink:href="#day0" transform="translate(80 211.91)"/>
+<use xlink:href="#day1" transform="translate(60 214.72)"/>
+<use xlink:href="#day0" transform="translate(40 235.01)"/>
+<use xlink:href="#day0" transform="translate(180 177.27)"/>
+<use xlink:href="#day0" transform="translate(160 188.82)"/>
+<use xlink:href="#day0" transform="translate(140 200.37)"/>
+<use xlink:href="#day0" transform="translate(120 211.91)"/>
+<use xlink:href="#day0" transform="translate(100 223.46)"/>
+<use xlink:href="#day0" transform="translate(80 235.01)"/>
+<use xlink:href="#day0" transform="translate(60 246.56)"/>
+<use xlink:href="#day0" transform="translate(200 188.82)"/>
+<use xlink:href="#day0" transform="translate(180 200.37)"/>
+<use xlink:href="#day2" transform="translate(160 208.86)"/>
+<use xlink:href="#day0" transform="translate(140 223.46)"/>
+<use xlink:href="#day0" transform="translate(120 235.01)"/>
+<use xlink:href="#day0" transform="translate(100 246.56)"/>
+<use xlink:href="#day0" transform="translate(80 258.1)"/>
+<use xlink:href="#day0" transform="translate(220 200.37)"/>
+<use xlink:href="#day0" transform="translate(200 211.91)"/>
+<use xlink:href="#day0" transform="translate(180 223.46)"/>
+<use xlink:href="#day0" transform="translate(160 235.01)"/>
+<use xlink:href="#day0" transform="translate(140 246.56)"/>
+<use xlink:href="#day0" transform="translate(120 258.1)"/>
+<use xlink:href="#day0" transform="translate(100 269.65)"/>
+<use xlink:href="#day0" transform="translate(240 211.91)"/>
+<use xlink:href="#day3" transform="translate(220 207.05)"/>
+<use xlink:href="#day0" transform="translate(200 235.01)"/>
+<use xlink:href="#day0" transform="translate(180 246.56)"/>
+<use xlink:href="#day0" transform="translate(160 258.1)"/>
+<use xlink:href="#day0" transform="translate(140 269.65)"/>
+<use xlink:href="#day0" transform="translate(120 281.2)"/>
+<use xlink:href="#day0" transform="translate(260 223.46)"/>
+<use xlink:href="#day0" transform="translate(240 235.01)"/>
+<use xlink:href="#day0" transform="translate(220 246.56)"/>
+<use xlink:href="#day0" transform="translate(200 258.1)"/>
+<use xlink:href="#day0" transform="translate(180 269.65)"/>
+<use xlink:href="#day0" transform="translate(160 281.2)"/>
+<use xlink:href="#day0" transform="translate(140 292.74)"/>
+<use xlink:href="#day0" transform="translate(280 235.01)"/>
+<use xlink:href="#day0" transform="translate(260 246.56)"/>
+<use xlink:href="#day0" transform="translate(240 258.1)"/>
+<use xlink:href="#day0" transform="translate(220 269.65)"/>
+<use xlink:href="#day0" transform="translate(200 281.2)"/>
+<use xlink:href="#day0" transform="translate(180 292.74)"/>
+<use xlink:href="#day0" transform="translate(160 304.29)"/>
+<use xlink:href="#day0" transform="translate(300 246.56)"/>
+<use xlink:href="#day0" transform="translate(280 258.1)"/>
+<use xlink:href="#day0" transform="translate(260 269.65)"/>
+<use xlink:href="#day0" transform="translate(240 281.2)"/>
+<use xlink:href="#day0" transform="translate(220 292.74)"/>
+<use xlink:href="#day0" transform="translate(200 304.29)"/>
+<use xlink:href="#day0" transform="translate(180 315.84)"/>
+<use xlink:href="#day0" transform="translate(320 258.1)"/>
+<use xlink:href="#day2" transform="translate(300 266.6)"/>
+<use xlink:href="#day0" transform="translate(280 281.2)"/>
+<use xlink:href="#day0" transform="translate(260 292.74)"/>
+<use xlink:href="#day0" transform="translate(240 304.29)"/>
+<use xlink:href="#day0" transform="translate(220 315.84)"/>
+<use xlink:href="#day0" transform="translate(200 327.38)"/>
+<use xlink:href="#day0" transform="translate(340 269.65)"/>
+<use xlink:href="#day0" transform="translate(320 281.2)"/>
+<use xlink:href="#day2" transform="translate(300 289.69)"/>
+<use xlink:href="#day4" transform="translate(280 272.97)"/>
+<use xlink:href="#day5" transform="translate(260 309.88)"/>
+<use xlink:href="#day0" transform="translate(240 327.38)"/>
+<use xlink:href="#day2" transform="translate(220 335.88)"/>
+<use xlink:href="#day6" transform="translate(360 267.24)"/>
+<use xlink:href="#day7" transform="translate(340 281.34)"/>
+<use xlink:href="#day2" transform="translate(320 301.24)"/>
+<use xlink:href="#day8" transform="translate(300 290.48)"/>
+<use xlink:href="#day8" transform="translate(280 302.03)"/>
+<use xlink:href="#day3" transform="translate(260 322.52)"/>
+<use xlink:href="#day6" transform="translate(240 336.52)"/>
+<use xlink:href="#day3" transform="translate(380 276.34)"/>
+<use xlink:href="#day9" transform="translate(360 276.88)"/>
+<use xlink:href="#day10" transform="translate(340 286.44)"/>
+<use xlink:href="#day9" transform="translate(320 299.98)"/>
+<use xlink:href="#day11" transform="translate(300 320.16)"/>
+<use xlink:href="#day4" transform="translate(280 319.16)"/>
+<use xlink:href="#day8" transform="translate(260 336.67)"/>
+<use xlink:href="#day6" transform="translate(400 290.34)"/>
+<use xlink:href="#day9" transform="translate(380 288.43)"/>
+<use xlink:href="#day6" transform="translate(360 313.43)"/>
+<use xlink:href="#day6" transform="translate(340 324.98)"/>
+<use xlink:href="#day6" transform="translate(320 336.52)"/>
+<use xlink:href="#day8" transform="translate(300 336.67)"/>
+<use xlink:href="#day9" transform="translate(280 346.17)"/>
+<use xlink:href="#day9" transform="translate(420 288.43)"/>
+<use xlink:href="#day6" transform="translate(400 313.43)"/>
+<use xlink:href="#day1" transform="translate(380 330.19)"/>
+<use xlink:href="#day8" transform="translate(360 325.12)"/>
+<use xlink:href="#day11" transform="translate(340 343.26)"/>
+<use xlink:href="#day12" transform="translate(320 352.53)"/>
+<use xlink:href="#day6" transform="translate(300 371.16)"/>
+<use xlink:href="#day8" transform="translate(440 302.03)"/>
+<use xlink:href="#day12" transform="translate(420 317.89)"/>
+<use xlink:href="#day7" transform="translate(400 339.08)"/>
+<use xlink:href="#day8" transform="translate(380 336.67)"/>
+<use xlink:href="#day9" transform="translate(360 346.17)"/>
+<use xlink:href="#day6" transform="translate(340 371.16)"/>
+<use xlink:href="#day12" transform="translate(320 375.62)"/>
+<use xlink:href="#day6" transform="translate(460 324.98)"/>
+<use xlink:href="#day11" transform="translate(440 331.71)"/>
+<use xlink:href="#day12" transform="translate(420 340.98)"/>
+<use xlink:href="#day13" transform="translate(400 350.34)"/>
+<use xlink:href="#day0" transform="translate(380 385.12)"/>
+<use xlink:href="#day6" transform="translate(360 382.71)"/>
+<use xlink:href="#day10" transform="translate(340 378.82)"/>
+<use xlink:href="#day11" transform="translate(480 331.71)"/>
+<use xlink:href="#day6" transform="translate(460 348.07)"/>
+<use xlink:href="#day6" transform="translate(440 359.62)"/>
+<use xlink:href="#day8" transform="translate(420 359.76)"/>
+<use xlink:href="#day13" transform="translate(400 373.43)"/>
+<use xlink:href="#day12" transform="translate(380 387.17)"/>
+<use xlink:href="#day13" transform="translate(360 396.52)"/>
+<use xlink:href="#day13" transform="translate(500 338.79)"/>
+<use xlink:href="#day7" transform="translate(480 362.17)"/>
+<use xlink:href="#day3" transform="translate(460 368.71)"/>
+<use xlink:href="#day11" transform="translate(440 377.9)"/>
+<use xlink:href="#day11" transform="translate(420 389.45)"/>
+<use xlink:href="#day6" transform="translate(400 405.81)"/>
+<use xlink:href="#day7" transform="translate(380 419.91)"/>
+<use xlink:href="#day7" transform="translate(520 362.17)"/>
+<use xlink:href="#day13" transform="translate(500 361.88)"/>
+<use xlink:href="#day6" transform="translate(480 382.71)"/>
+<use xlink:href="#day0" transform="translate(460 408.21)"/>
+<use xlink:href="#day14" transform="translate(440 381.29)"/>
+<use xlink:href="#day0" transform="translate(420 431.31)"/>
+<use xlink:href="#day5" transform="translate(400 436.89)"/>
+<use xlink:href="#day10" transform="translate(540 355.73)"/>
+<use xlink:href="#day8" transform="translate(520 371.31)"/>
+<use xlink:href="#day2" transform="translate(500 405.16)"/>
+<use xlink:href="#day11" transform="translate(480 400.99)"/>
+<use xlink:href="#day5" transform="translate(460 425.35)"/>
+<use xlink:href="#day6" transform="translate(440 428.9)"/>
+<use xlink:href="#day0" transform="translate(420 454.4)"/>
+<use xlink:href="#day3" transform="translate(560 380.26)"/>
+<use xlink:href="#day6" transform="translate(540 394.26)"/>
+<use xlink:href="#day7" transform="translate(520 408.36)"/>
+<use xlink:href="#day0" transform="translate(500 431.31)"/>
+<use xlink:href="#day8" transform="translate(480 417.5)"/>
+<use xlink:href="#day10" transform="translate(460 425.01)"/>
+<use xlink:href="#day0" transform="translate(440 465.95)"/>
+<use xlink:href="#day1" transform="translate(580 399.47)"/>
+<use xlink:href="#day7" transform="translate(560 408.36)"/>
+<use xlink:href="#day0" transform="translate(540 431.31)"/>
+<use xlink:href="#day0" transform="translate(520 442.85)"/>
+<use xlink:href="#day6" transform="translate(500 440.45)"/>
+<use xlink:href="#day1" transform="translate(480 457.21)"/>
+<use xlink:href="#day0" transform="translate(460 477.5)"/>
+<use xlink:href="#day5" transform="translate(600 413.8)"/>
+<use xlink:href="#day1" transform="translate(580 422.57)"/>
+<use xlink:href="#day2" transform="translate(560 439.8)"/>
+<use xlink:href="#day2" transform="translate(540 451.35)"/>
+<use xlink:href="#day2" transform="translate(520 462.9)"/>
+<use xlink:href="#day2" transform="translate(500 474.44)"/>
+<use xlink:href="#day1" transform="translate(480 480.3)"/>
+<use xlink:href="#day7" transform="translate(620 419.91)"/>
+<use xlink:href="#day1" transform="translate(600 434.11)"/>
+<use xlink:href="#day6" transform="translate(580 440.45)"/>
+<use xlink:href="#day7" transform="translate(560 454.55)"/>
+<use xlink:href="#day7" transform="translate(540 466.09)"/>
+<use xlink:href="#day7" transform="translate(520 477.64)"/>
+<use xlink:href="#day6" transform="translate(500 486.63)"/>
+<use xlink:href="#day5" transform="translate(640 436.89)"/>
+<use xlink:href="#day3" transform="translate(620 437.99)"/>
+<use xlink:href="#day7" transform="translate(600 454.55)"/>
+<use xlink:href="#day2" transform="translate(580 474.44)"/>
+<use xlink:href="#day12" transform="translate(560 468)"/>
+<use xlink:href="#day7" transform="translate(540 489.19)"/>
+<use xlink:href="#day11" transform="translate(520 493.37)"/>
+<use xlink:href="#day1" transform="translate(660 445.66)"/>
+<use xlink:href="#day6" transform="translate(640 451.99)"/>
+<use xlink:href="#day1" transform="translate(620 468.76)"/>
+<use xlink:href="#day2" transform="translate(600 485.99)"/>
+<use xlink:href="#day7" transform="translate(580 489.19)"/>
+<use xlink:href="#day2" transform="translate(560 509.09)"/>
+<use xlink:href="#day5" transform="translate(540 517.72)"/>
+<use xlink:href="#day2" transform="translate(680 462.9)"/>
+<use xlink:href="#day2" transform="translate(660 474.44)"/>
+<use xlink:href="#day5" transform="translate(640 483.08)"/>
+<use xlink:href="#day2" transform="translate(620 497.54)"/>
+<use xlink:href="#day2" transform="translate(600 509.09)"/>
+<use xlink:href="#day2" transform="translate(580 520.63)"/>
+<use xlink:href="#day2" transform="translate(560 532.18)"/>
+<use xlink:href="#day2" transform="translate(700 474.44)"/>
+<use xlink:href="#day2" transform="translate(680 485.99)"/>
+<use xlink:href="#day2" transform="translate(660 497.54)"/>
+<use xlink:href="#day2" transform="translate(640 509.09)"/>
+<use xlink:href="#day2" transform="translate(620 520.63)"/>
+<use xlink:href="#day2" transform="translate(600 532.18)"/>
+<use xlink:href="#day2" transform="translate(580 543.73)"/>
+<use xlink:href="#day1" transform="translate(720 480.3)"/>
+<use xlink:href="#day2" transform="translate(700 497.54)"/>
+<use xlink:href="#day5" transform="translate(680 506.18)"/>
+<use xlink:href="#day2" transform="translate(660 520.63)"/>
+<use xlink:href="#day2" transform="translate(640 532.18)"/>
+<use xlink:href="#day2" transform="translate(620 543.73)"/>
+<use xlink:href="#day7" transform="translate(600 546.92)"/>
+<use xlink:href="#day7" transform="translate(740 489.19)"/>
+<use xlink:href="#day6" transform="translate(720 498.18)"/>
+<use xlink:href="#day7" transform="translate(700 512.28)"/>
+<use xlink:href="#day5" transform="translate(680 529.27)"/>
+<use xlink:href="#day7" transform="translate(660 535.38)"/>
+<use xlink:href="#day1" transform="translate(640 549.58)"/>
+<use xlink:href="#day2" transform="translate(620 566.82)"/>
+<use xlink:href="#day5" transform="translate(760 506.18)"/>
+<use xlink:href="#day7" transform="translate(740 512.28)"/>
+<use xlink:href="#day2" transform="translate(720 532.18)"/>
+<use xlink:href="#day2" transform="translate(700 543.73)"/>
+<use xlink:href="#day2" transform="translate(680 555.27)"/>
+<use xlink:href="#day5" transform="translate(660 563.91)"/>
+<use xlink:href="#day5" transform="translate(640 575.46)"/>
+<use xlink:href="#day2" transform="translate(780 520.63)"/>
+<use xlink:href="#day5" transform="translate(760 529.27)"/>
+<use xlink:href="#day2" transform="translate(740 543.73)"/>
+<use xlink:href="#day2" transform="translate(720 555.27)"/>
+<use xlink:href="#day2" transform="translate(700 566.82)"/>
+<use xlink:href="#day2" transform="translate(680 578.37)"/>
+<use xlink:href="#day2" transform="translate(660 589.91)"/>
+<use xlink:href="#day2" transform="translate(800 532.18)"/>
+<use xlink:href="#day2" transform="translate(780 543.73)"/>
+<use xlink:href="#day2" transform="translate(760 555.27)"/>
+<use xlink:href="#day2" transform="translate(740 566.82)"/>
+<use xlink:href="#day2" transform="translate(720 578.37)"/>
+<use xlink:href="#day5" transform="translate(700 587.01)"/>
+<use xlink:href="#day5" transform="translate(680 598.55)"/>
+<use xlink:href="#day5" transform="translate(820 540.82)"/>
+<use xlink:href="#day2" transform="translate(800 555.27)"/>
+<use xlink:href="#day2" transform="translate(780 566.82)"/>
+<use xlink:href="#day7" transform="translate(760 570.02)"/>
+<use xlink:href="#day1" transform="translate(740 584.23)"/>
+<use xlink:href="#day2" transform="translate(720 601.46)"/>
+<use xlink:href="#day2" transform="translate(700 613.01)"/>
+<use xlink:href="#day2" transform="translate(840 555.27)"/>
+<use xlink:href="#day2" transform="translate(820 566.82)"/>
+<use xlink:href="#day2" transform="translate(800 578.37)"/>
+<use xlink:href="#day2" transform="translate(780 589.91)"/>
+<use xlink:href="#day2" transform="translate(760 601.46)"/>
+<use xlink:href="#day2" transform="translate(740 613.01)"/>
+<use xlink:href="#day2" transform="translate(720 624.56)"/>
+<use xlink:href="#day5" transform="translate(860 563.91)"/>
+<use xlink:href="#day2" transform="translate(840 578.37)"/>
+<use xlink:href="#day2" transform="translate(820 589.91)"/>
+<use xlink:href="#day2" transform="translate(800 601.46)"/>
+<use xlink:href="#day2" transform="translate(780 613.01)"/>
+<use xlink:href="#day1" transform="translate(760 618.87)"/>
+<use xlink:href="#day7" transform="translate(740 627.75)"/>
+<use xlink:href="#day7" transform="translate(880 570.02)"/>
+<use xlink:href="#day6" transform="translate(860 579.01)"/>
+<use xlink:href="#day5" transform="translate(840 598.55)"/>
+<use xlink:href="#day2" transform="translate(820 613.01)"/>
+<use xlink:href="#day2" transform="translate(800 624.56)"/>
+<use xlink:href="#day1" transform="translate(780 630.41)"/>
+<use xlink:href="#day2" transform="translate(760 647.65)"/>
+<use xlink:href="#day2" transform="translate(900 589.91)"/>
+<use xlink:href="#day5" transform="translate(880 598.55)"/>
+<use xlink:href="#day2" transform="translate(860 613.01)"/>
+<use xlink:href="#day15" transform="translate(840 587.47)"/>
+<use xlink:href="#day1" transform="translate(820 630.41)"/>
+<use xlink:href="#day16" transform="translate(800 601.39)"/>
+<use xlink:href="#day2" transform="translate(780 659.2)"/>
+<use xlink:href="#day1" transform="translate(920 595.77)"/>
+<use xlink:href="#day2" transform="translate(900 613.01)"/>
+<use xlink:href="#day11" transform="translate(880 608.84)"/>
+<use xlink:href="#day7" transform="translate(860 627.75)"/>
+<use xlink:href="#day2" transform="translate(840 647.65)"/>
+<use xlink:href="#day5" transform="translate(820 656.29)"/>
+<use xlink:href="#day5" transform="translate(800 667.83)"/>
+<use xlink:href="#day6" transform="translate(940 602.1)"/>
+<use xlink:href="#day8" transform="translate(920 602.25)"/>
+<use xlink:href="#day1" transform="translate(900 630.41)"/>
+<use xlink:href="#day12" transform="translate(880 629.66)"/>
+<use xlink:href="#day5" transform="translate(860 656.29)"/>
+<use xlink:href="#day5" transform="translate(840 667.83)"/>
+<use xlink:href="#day9" transform="translate(820 657.93)"/>
+<use xlink:href="#day5" transform="translate(960 621.65)"/>
+<use xlink:href="#day2" transform="translate(940 636.1)"/>
+<use xlink:href="#day7" transform="translate(920 639.3)"/>
+<use xlink:href="#day7" transform="translate(900 650.85)"/>
+<use xlink:href="#day12" transform="translate(880 652.75)"/>
+<use xlink:href="#day5" transform="translate(860 679.38)"/>
+<use xlink:href="#day2" transform="translate(840 693.84)"/>
+<use xlink:href="#day2" transform="translate(980 636.1)"/>
+<use xlink:href="#day2" transform="translate(960 647.65)"/>
+<use xlink:href="#day2" transform="translate(940 659.2)"/>
+<use xlink:href="#day2" transform="translate(920 670.74)"/>
+<use xlink:href="#day2" transform="translate(900 682.29)"/>
+<use xlink:href="#day2" transform="translate(880 693.84)"/>
+<use xlink:href="#day2" transform="translate(860 705.38)"/>
+<use xlink:href="#day2" transform="translate(1000 647.65)"/>
+<use xlink:href="#day2" transform="translate(980 659.2)"/>
+<use xlink:href="#day2" transform="translate(960 670.74)"/>
+<use xlink:href="#day5" transform="translate(940 679.38)"/>
+<use xlink:href="#day2" transform="translate(920 693.84)"/>
+<use xlink:href="#day5" transform="translate(900 702.48)"/>
+<use xlink:href="#day5" transform="translate(880 714.02)"/>
+<use xlink:href="#day2" transform="translate(1020 659.2)"/>
+<use xlink:href="#day2" transform="translate(1000 670.74)"/>
+<use xlink:href="#day2" transform="translate(980 682.29)"/>
+<use xlink:href="#day2" transform="translate(960 693.84)"/>
+<use xlink:href="#day5" transform="translate(940 702.48)"/>
+<use xlink:href="#day2" transform="translate(920 716.93)"/>
+<use xlink:href="#day17" transform="translate(900 683.66)"/>
+<use xlink:href="#day18" transform="translate(1040 617.76)"/>
+<use xlink:href="#day2" transform="translate(1020 682.29)"/>
+<use xlink:href="#day2" transform="translate(1000 693.84)"/>
+<use xlink:href="#day2" transform="translate(980 705.38)"/>
+<use xlink:href="#day1" transform="translate(960 711.24)"/>
+<use xlink:href="#day2" transform="translate(940 728.48)"/>
+<use xlink:href="#day2" transform="translate(920 740.03)"/>
+<use xlink:href="#day2" transform="translate(1060 682.29)"/>
+<use xlink:href="#day2" transform="translate(1040 693.84)"/>
+<use xlink:href="#day2" transform="translate(1020 705.38)"/>
+<use xlink:href="#day2" transform="translate(1000 716.93)"/>
+<use xlink:href="#day2" transform="translate(980 728.48)"/>
+<use xlink:href="#day2" transform="translate(960 740.03)"/>
+<use xlink:href="#day2" transform="translate(940 751.57)"/>
+<use xlink:href="#day1" transform="translate(1080 688.15)"/>
+<use xlink:href="#day2" transform="translate(1060 705.38)"/>
+<use xlink:href="#day17" transform="translate(1040 672.11)"/>
+<use xlink:href="#day5" transform="translate(1020 725.57)"/>
+<use xlink:href="#day5" transform="translate(1000 737.12)"/>
+<use xlink:href="#day19" transform="translate(980 712.86)"/>
+<use xlink:href="#day2" transform="translate(960 763.12)"/>
+<use xlink:href="#day2" transform="translate(1100 705.38)"/>
+<use xlink:href="#day2" transform="translate(1080 716.93)"/>
+<use xlink:href="#day5" transform="translate(1060 725.57)"/>
+<use xlink:href="#day2" transform="translate(1040 740.03)"/>
+<use xlink:href="#day5" transform="translate(1020 748.66)"/>
+<use xlink:href="#day5" transform="translate(1000 760.21)"/>
+<use xlink:href="#day2" transform="translate(980 774.67)"/>
+<use xlink:href="#day2" transform="translate(1120 716.93)"/>
+<use xlink:href="#day2" transform="translate(1100 728.48)"/>
+<use xlink:href="#day2" transform="translate(1080 740.03)"/>
+<use xlink:href="#day2" transform="translate(1060 751.57)"/>
+<use xlink:href="#day20" transform="translate(1040 731.17)"/>
+<use xlink:href="#day2" transform="translate(1020 774.67)"/>
+<use xlink:href="#day2" transform="translate(1000 786.21)"/>
+<use xlink:href="#day2" transform="translate(1140 728.48)"/>
+<use xlink:href="#day2" transform="translate(1120 740.03)"/>
+<use xlink:href="#day2" transform="translate(1100 751.57)"/>
+<use xlink:href="#day2" transform="translate(1080 763.12)"/>
+<use xlink:href="#day2" transform="translate(1060 774.67)"/>
+<use xlink:href="#day2" transform="translate(1040 786.21)"/>
+<use xlink:href="#day5" transform="translate(1020 794.85)"/>
+<use xlink:href="#day2" transform="translate(1160 740.03)"/>
+<use xlink:href="#day2" transform="translate(1140 751.57)"/>
+<use xlink:href="#day2" transform="translate(1120 763.12)"/>
+<use xlink:href="#day2" transform="translate(1100 774.67)"/>
+<use xlink:href="#day3" transform="translate(1080 772.86)"/>
+<use xlink:href="#day6" transform="translate(1060 786.86)"/>
+<use xlink:href="#day2" transform="translate(1040 809.31)"/>
+<use xlink:href="#day11" transform="translate(1180 735.86)"/>
+<use xlink:href="#day2" transform="translate(1160 763.12)"/>
+<use xlink:href="#day2" transform="translate(1140 774.67)"/>
+</g>
+<defs>
+  <mask id="faces" mask-type="alpha" maskUnits="userSpaceOnUse" x="0" y="210" width="1280" height="386">
+    <use xlink:href="#skyline"/>
+  </mask>
+  <linearGradient id="sunlight">
+    <stop stop-color="#A0DCFF" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#DBFDFF" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#8ACDFF" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<g mask="url(#faces)">
+  <g class="light">
+    <rect x="-310" y="210" width="310" height="386" transform="skewX(-18)" fill="url(#sunlight)"/>
+  </g>
+</g>
+<text x="48" y="546">14 Dec 2025 &#8212; 15 Dec 2026</text>
+</svg>
