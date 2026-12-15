@@ -15,7 +15,23 @@
     @keyframes mark { 0%,42%,100% { opacity: .24; } 50%,75% { opacity: 1; } }
     @media (max-width: 570px) { text { font-size: 30px; } }
   </style>
+  <defs>
+    <linearGradient id="mint" x2="0" y2="1">
+      <stop stop-color="#19F9CF" stop-opacity=".32"/><stop offset="1" stop-color="#19F9CF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="peach" x2="0" y2="1">
+      <stop stop-color="#FF934E" stop-opacity=".34"/><stop offset="1" stop-color="#F72783" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="warning">
+      <stop stop-color="#FFB968"/><stop offset=".84" stop-color="#FF886D"/><stop offset="1" stop-color="#FF519B"/>
+    </linearGradient>
+    <!-- Both example series use 2 vertical units per event. -->
+    <path id="steady" pathLength="100" d="M48 155L98 157L148 153L198 155L248 149L298 151L348 159L398 155L448 155"/>
+    <path id="drop" pathLength="100" d="M552 75L602 73L652 81L702 65L752 73L802 83L852 69L902 75L952 155"/>
+  </defs>
   <rect width="1000" height="263" rx="18" fill="#100D1C"/>
+  <path d="M48 155L98 157L148 153L198 155L248 149L298 151L348 159L398 155L448 155V195H48Z" fill="url(#mint)"/>
+  <path d="M552 75L602 73L652 81L702 65L752 73L802 83L852 69L902 75L952 155V195H552Z" fill="url(#peach)"/>
   <g fill="none" stroke="#483751" stroke-width="1.5">
     <path d="M500 29V233M43 195H453M547 195H957"/>
     <path d="M43 75H453M43 155H453M547 75H957M547 155H957" stroke-dasharray="4 6"/>
@@ -28,20 +44,15 @@
     <text x="248" y="235" text-anchor="middle">Steady usage</text>
     <text x="752" y="235" text-anchor="middle">A sudden drop</text>
   </g>
-  <!-- Both example series use 2 vertical units per event. -->
-  <defs>
-    <path id="steady" pathLength="100" d="M48 155L98 157L148 153L198 155L248 149L298 151L348 159L398 155L448 155"/>
-    <path id="drop" pathLength="100" d="M552 75L602 73L652 81L702 65L752 73L802 83L852 69L902 75L952 155"/>
-  </defs>
   <g stroke-linecap="round" stroke-linejoin="round" stroke-width="5" fill="none">
-    <use xlink:href="#steady" stroke="#317B71"/>
-    <use xlink:href="#drop" stroke="#9C5348"/>
+    <use xlink:href="#steady" stroke="#3F9E90"/>
+    <use xlink:href="#drop" stroke="#C36465"/>
     <use xlink:href="#steady" class="series" stroke="#68FFDB"/>
-    <use xlink:href="#drop" class="series" stroke="#FF9972"/>
+    <use xlink:href="#drop" class="series" stroke="url(#warning)"/>
   </g>
   <g class="halo">
     <circle cx="448" cy="155" r="14" fill="#68FFDB" opacity=".25"/>
-    <circle cx="952" cy="155" r="14" fill="#FF9972" opacity=".25"/>
+    <circle cx="952" cy="155" r="14" fill="#FF519B" opacity=".38"/>
   </g>
-  <circle cx="448" cy="155" r="6" fill="#B4FFF0"/><circle cx="952" cy="155" r="6" fill="#FFD5BD"/>
+  <circle cx="448" cy="155" r="6" fill="#B4FFF0"/><circle cx="952" cy="155" r="6" fill="#FFB1CE"/>
 </svg>

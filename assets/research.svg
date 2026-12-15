@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="222" viewBox="0 0 1000 222" role="img" aria-labelledby="title desc">
+  <title id="title">From city traffic to solar panels</title>
+  <desc id="desc">A miniature intersection for HyperRouteX, a faceted heart for Remedy AI and a sunlit solar panel being inspected for dust.</desc>
+  <style>
+    text { font: 600 26px "Segoe UI", Arial, sans-serif; fill: #FFF7F2; text-anchor: middle; }
+    @media (max-width: 570px) { text { font-size: 30px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .car { animation: cross 8s linear -.8s infinite; }
+      .beat { animation: pulse 8s ease-in-out -.8s infinite; }
+      .scan { animation: inspect 8s ease-in-out -.8s infinite; }
+    }
+    @keyframes cross {
+      0% { transform: translate(0,0); opacity: 0; }
+      4%,29% { opacity: 1; }
+      34%,100% { transform: translate(-76px,38px); opacity: 0; }
+    }
+    @keyframes pulse {
+      0%,32%,42%,53%,100% { transform: scale(1); }
+      37% { transform: scale(1.085); }
+      46% { transform: scale(1.045); }
+    }
+    @keyframes inspect {
+      0%,51% { transform: translateX(0); opacity: 0; }
+      57%,81% { opacity: 1; }
+      89%,100% { transform: translateX(180px); opacity: 0; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="teal"><stop stop-color="#074B5D"/><stop offset="1" stop-color="#0A5A85" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ruby"><stop stop-color="#782054"/><stop offset="1" stop-color="#BB127C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gold"><stop stop-color="#984322"/><stop offset="1" stop-color="#FF6509" stop-opacity="0"/></radialGradient>
+    <linearGradient id="thread">
+      <stop stop-color="#24FFE3"/><stop offset=".5" stop-color="#FA66CB"/><stop offset="1" stop-color="#FFBC64"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".25" y2="1">
+      <stop stop-color="#0DA5C1"/><stop offset="1" stop-color="#2B3668"/>
+    </linearGradient>
+    <linearGradient id="heart" x2=".5" y2="1">
+      <stop stop-color="#FFAB80"/><stop offset=".45" stop-color="#FF3477"/><stop offset="1" stop-color="#980C8E"/>
+    </linearGradient>
+    <linearGradient id="cells" x2=".9" y2=".85">
+      <stop stop-color="#21DDFC"/><stop offset=".35" stop-color="#3753D2"/>
+      <stop offset=".8" stop-color="#66289E"/><stop offset="1" stop-color="#F06FB6"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#FFF599"/><stop offset=".55" stop-color="#FFAB45"/><stop offset="1" stop-color="#FF475B"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#88F8FF" stop-opacity="0"/><stop offset="1" stop-color="#ADFFF7" stop-opacity=".78"/>
+    </linearGradient>
+    <g id="tower" stroke-linejoin="round">
+      <path d="M-16 0V-44L0-52L16-44V0L0 8Z" fill="url(#glass)" stroke="#3CBFDD"/>
+      <path d="M0 8V-36L16-44V0Z" fill="#14183D" opacity=".65"/>
+      <path d="M-16-44L0-52L16-44L0-36Z" fill="#65F3EC"/>
+      <path d="M-12-36L-3-31M-12-27L-3-22M-12-18L-3-13M4-24L12-28" fill="none" stroke="#89FFFC" stroke-width="3"/>
+    </g>
+    <g id="vehicle" stroke-linejoin="round">
+      <path d="M-13-3L4-11L13-7V0L-4 8L-13 4Z" fill="currentColor" stroke="#0E132D" stroke-width="1.5"/>
+      <path d="M-13-3L-4 1L13-7V-1L-4 7L-13 3Z" fill="#12143D" opacity=".42"/>
+      <path d="M-8-5L-5-11L2-14L8-11L9-6L-1-1Z" fill="#182046"/>
+      <path d="M-5-11L2-14L8-11L1-8Z" fill="currentColor"/>
+      <path d="M-11 0L-6 2" stroke="#FFFBCB" stroke-width="2"/>
+    </g>
+    <clipPath id="panel"><rect width="138" height="88" rx="3"/></clipPath>
+  </defs>
+  <rect width="1000" height="222" rx="20" fill="#100D1C"/>
+  <ellipse cx="168" cy="94" rx="165" ry="115" fill="url(#teal)"/>
+  <ellipse cx="500" cy="95" rx="155" ry="112" fill="url(#ruby)" opacity=".76"/>
+  <ellipse cx="902" cy="65" rx="126" ry="104" fill="url(#gold)" opacity=".8"/>
+  <path d="M0 105H317L329 94H386L399 105H601L614 94H671L683 105H1000" fill="none" stroke="url(#thread)" stroke-width="2" opacity=".47"/>
+  <g fill="#8BFFEF"><circle cx="329" cy="94" r="4"/><circle cx="671" cy="94" r="4" fill="#FFB071"/></g>
+
+  <!-- HyperRouteX. The moving car stays in the near lane of the intersection. -->
+  <g transform="translate(167 101)">
+    <path d="M-110 0V9L0 64L110 9V0Z" fill="#17637C" stroke="#3BCBCD"/>
+    <path d="M-110 0L0 55V64L-110 9Z" fill="#213656" stroke="#3BCBCD"/>
+    <path d="M-110 0L0-55L110 0L0 55Z" fill="#144353" stroke="#58FDEC" stroke-width="2"/>
+    <path d="M-77-16L-46-32L0-9L46-32L77-16L32 0L77 16L46 32L0 9L-46 32L-77 16L-32 0Z" fill="#191C38"/>
+    <path d="M-72-19L-34 0L-72 19M-38-36L0-17L38-36M72-19L34 0L72 19M-38 36L0 17L38 36" stroke="#5BA8CC" fill="none" stroke-width="2"/>
+    <path d="M-55 27.5L55-27.5M-55-27.5L-17-8.5M17 8.5L55 27.5" stroke="#E5DFCE" stroke-width="2.2" stroke-dasharray="7 6"/>
+    <use xlink:href="#tower" x="-65"/>
+    <use xlink:href="#tower" transform="translate(-9 -32) scale(.83)"/>
+    <use xlink:href="#tower" transform="translate(12 -34) scale(.55)"/>
+    <use xlink:href="#tower" transform="translate(68 0) scale(.76)"/>
+    <use xlink:href="#vehicle" transform="translate(-37 -12) scale(-1 1)" color="#FF7F7F"/>
+    <g class="car"><use xlink:href="#vehicle" x="43" y="-15" color="#FFCD5B"/></g>
+    <path d="M13 34V7" stroke="#A7D5F9" stroke-width="3"/>
+    <rect x="6" y="-7" width="14" height="28" rx="5" fill="#14142B" stroke="#78BCDF" stroke-width="1.6"/>
+    <circle cx="13" cy="0" r="3.7" fill="#8B3546"/><circle cx="13" cy="13" r="4.4" fill="#53FFAF"/>
+  </g>
+
+  <!-- Remedy AI. Facets follow the two lobes of the heart. -->
+  <g transform="translate(500 92)">
+    <ellipse cy="58" rx="64" ry="10" fill="#FF74B7" opacity=".09"/>
+    <ellipse cy="58" rx="48" ry="6" fill="none" stroke="#FE8AC9" stroke-width="1.5" opacity=".39"/>
+    <g class="beat">
+      <path d="M0-32L19-50L45-47L64-27L63-3L44 21L0 56L-44 21L-63-3L-64-27L-45-47L-19-50Z" fill="url(#heart)" stroke="#FFA1B5" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-64-27L-45-47L-19-50L-35-26Z" fill="#FFCAAA"/>
+      <path d="M-64-27L-35-26L-44 21L-63-3Z" fill="#F44B86"/>
+      <path d="M-35-26L-19-50L0-32L-5 1Z" fill="#FF896F"/>
+      <path d="M-35-26L-5 1L-44 21Z" fill="#FF3262"/>
+      <path d="M-44 21L-5 1L0 56Z" fill="#CA176B"/>
+      <path d="M0-32L19-50L45-47L29-24Z" fill="#FF86BF"/>
+      <path d="M29-24L45-47L64-27L63-3Z" fill="#F05FB5"/>
+      <path d="M29-24L63-3L44 21L-5 1Z" fill="#CE1D87"/>
+      <path d="M-5 1L44 21L0 56Z" fill="#8D2A9B"/>
+      <path d="M0-32L29-24L-5 1Z" fill="#FF4D90"/>
+    </g>
+    <path d="M-106 13H-48L-33-3L-21 13H-9L2-16L15 25L25 6L32 13H106" fill="none" stroke="#FFF5D9" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.5"/>
+  </g>
+
+  <!-- A band of light sweeps across the photovoltaic cells. -->
+  <g transform="translate(900 55)">
+    <circle r="29" fill="url(#sun)"/>
+    <path d="M-40 0H-48M40 0H48M0-39V-46M-28-28L-34-34M28-28L34-34M37-14L43-17M-37-14L-43-17" stroke="#FFC96D" stroke-linecap="round" stroke-width="3.5"/>
+  </g>
+  <path d="M759 122V137L798 86M875 147V161L917 99M844 151L879 161L924 132" fill="none" stroke="#9582C6" stroke-width="5" stroke-linejoin="round"/>
+  <g transform="matrix(1 .29 -.54 .84 792 39)">
+    <rect x="4" y="7" width="138" height="88" rx="3" fill="#56407F" stroke="#BF94E1" stroke-width="2"/>
+    <rect width="138" height="88" rx="3" fill="url(#cells)" stroke="#E3F9FF" stroke-width="3"/>
+    <path d="M23 0V88M46 0V88M69 0V88M92 0V88M115 0V88M0 22H138M0 44H138M0 66H138" fill="none" stroke="#BEECFF" stroke-width="1.5" opacity=".82"/>
+    <g clip-path="url(#panel)">
+      <g fill="#FFE095" opacity=".86">
+        <circle cx="107" cy="33" r="4"/><circle cx="99" cy="38" r="2.2"/><circle cx="123" cy="47" r="3"/>
+        <circle cx="115" cy="51" r="2.3"/><circle cx="100" cy="52" r="3.1"/><circle cx="123" cy="35" r="1.7"/>
+      </g>
+      <g class="scan" opacity="0">
+        <rect x="-38" width="34" height="88" fill="url(#light)"/>
+        <path d="M-4 0V88" stroke="#FBFFD9" stroke-width="3"/>
+      </g>
+    </g>
+  </g>
+  <text x="167" y="201">Traffic control</text>
+  <text x="500" y="201">Symptom analysis</text>
+  <text x="833" y="201">Dust detection</text>
+</svg>
