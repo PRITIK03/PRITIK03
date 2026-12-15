@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Finalist</title>
+  <defs>
+    <linearGradient id="mint" x2=".75" y2="1">
+      <stop stop-color="#D2FFF4"/><stop offset=".48" stop-color="#48F6D4"/><stop offset="1" stop-color="#288DC9"/>
+    </linearGradient>
+  </defs>
+  <path fill="#8E68FF" d="M3 3H12L20 15H11Z"/>
+  <path fill="#E882FE" d="M29 3H20L12 15H21Z"/>
+  <circle cx="16" cy="20" r="10" fill="url(#mint)" stroke="#217F92"/>
+  <circle cx="16" cy="20" r="7" fill="#164061"/>
+  <path fill="#8DFDEA" d="M16 14L17.8 18L22 18.5L19 21.4L19.6 25.5L16 23.5L12.4 25.5L13 21.4L10 18.5L14.2 18Z"/>
+</svg>
