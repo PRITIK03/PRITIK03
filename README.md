@@ -7,7 +7,7 @@
 
 Where did the model get that answer? I built [Veritas](https://github.com/PRITIK03/veritas-agent) to check each reply against the passages it retrieved, list the sources and flag anything it can’t verify.
 
-I build Python services for computer vision and agentic RAG. At **TC Consulting Services**, I help plan AWS deployments for internal AI tools.
+I build Python services for computer vision and agentic RAG. At **TC Consulting Services**, I help plan AWS deployments.
 
 ## Experience & education
 
@@ -24,8 +24,8 @@ I build Python services for computer vision and agentic RAG. At **TC Consulting 
 - **Unified Mentor** · *Jan–Mar 2025*<br>
   Data science intern · I built price prediction and recommendation models.
 
-**B.Tech in Artificial Intelligence and Data Science** · *2026*<br>
-N. K. Orchid College of Engineering and Technology, Solapur
+**B.Tech in Artificial Intelligence and Data Science**<br>
+N. K. Orchid College of Engineering and Technology, Solapur · *2026*
 
 ## Churn detection
 
