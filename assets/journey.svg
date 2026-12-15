@@ -3,7 +3,7 @@
   <desc id="desc">Computer vision in 2024, backend engineering in 2025, then agentic AI and cloud infrastructure in 2026.</desc>
   <style>
     .date { font: 600 21px Consolas, "Liberation Mono", monospace; }
-    .phase { font: 600 26px "Segoe UI", Arial, sans-serif; fill: #F0F6FF; }
+    .phase { font: 600 26px "Segoe UI", Arial, sans-serif; fill: #FFF7F2; }
     @media (max-width: 570px) {
       .date { font-size: 26px; }
       .phase { font-size: 30px; }
@@ -11,27 +11,27 @@
   </style>
   <defs>
     <linearGradient id="route">
-      <stop stop-color="#00F5D4" stop-opacity="0"/><stop offset=".17" stop-color="#00F5D4"/>
+      <stop stop-color="#68FFDB" stop-opacity="0"/><stop offset=".17" stop-color="#68FFDB"/>
       <stop offset=".5" stop-color="#8A93FF"/><stop offset=".83" stop-color="#F092FF"/>
-      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFA453" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="sky"><stop stop-color="#282458"/><stop offset="1" stop-color="#0B0F19"/></radialGradient>
+    <radialGradient id="sky"><stop stop-color="#62253E"/><stop offset="1" stop-color="#100D1C"/></radialGradient>
   </defs>
-  <rect width="1000" height="138" rx="18" fill="#0B0F19"/>
+  <rect width="1000" height="138" rx="18" fill="#100D1C"/>
   <ellipse cx="500" cy="61" rx="490" ry="64" fill="url(#sky)" opacity=".48"/>
   <path d="M0 83Q500 16 1000 83" fill="none" stroke="url(#route)" stroke-width="2.3"/>
   <path d="M0 91Q500 24 1000 91" fill="none" stroke="url(#route)" stroke-dasharray="1 6" opacity=".58"/>
   <g text-anchor="middle" class="date">
-    <text x="167" y="40" fill="#32F3DB">2024</text>
-    <text x="500" y="30" fill="#A7B2FF">2025</text>
-    <text x="833" y="40" fill="#EDA7FF">2026</text>
+    <text x="167" y="40" fill="#68FFDB">2024</text>
+    <text x="500" y="30" fill="#FF8DCA">2025</text>
+    <text x="833" y="40" fill="#FFC386">2026</text>
   </g>
-  <g stroke-width="3" stroke="#0B0F19">
-    <circle cx="167" cy="64" r="9" fill="#00F5D4"/>
-    <circle cx="500" cy="49.5" r="9" fill="#939FFF"/>
-    <circle cx="833" cy="64" r="9" fill="#E687FF"/>
+  <g stroke-width="3" stroke="#100D1C">
+    <circle cx="167" cy="64" r="9" fill="#68FFDB"/>
+    <circle cx="500" cy="49.5" r="9" fill="#FD63B3"/>
+    <circle cx="833" cy="64" r="9" fill="#FFA453"/>
   </g>
-  <circle cx="833" cy="64" r="14" fill="none" stroke="#E687FF" stroke-width="1.5"/>
+  <circle cx="833" cy="64" r="14" fill="none" stroke="#FFA453" stroke-width="1.5"/>
   <g class="phase" text-anchor="middle">
     <text x="167" y="110">Computer vision</text>
     <text x="500" y="99">Backend &amp; APIs</text>

@@ -1,97 +1,135 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="322" viewBox="0 0 1000 322" role="img" aria-labelledby="title desc">
-  <title id="title">How I design AI services</title>
-  <desc id="desc">I split and embed text for FAISS retrieval and LLM generation, or extract image features with VGG16 for SVM classification. I serve predictions with FastAPI or Flask and monitor latency and errors on AWS.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="336" viewBox="0 0 1000 336" role="img" aria-labelledby="title desc">
+  <title id="title">Two routes to an inference API</title>
+  <desc id="desc">Documents are split, embedded and retrieved for a language model. Images are resized and classified using VGG16 and an SVM. FastAPI or Flask serves inference, with latency and error monitoring on AWS.</desc>
   <style>
-    .flow { stroke-dasharray: 10 90; animation: pass 5s ease-in-out infinite; }
-    .photo { animation-delay: -2.5s; }
-    .response { animation: pass 2.5s ease-in-out infinite; animation-delay: -1.45s; }
+    .flow { opacity: 0; stroke-dasharray: 4 100; }
+    @media (prefers-reduced-motion: no-preference) {
+      .input { animation: send 8s ease-in-out infinite; }
+      .vision { animation-delay: -4s; }
+      .output { animation: reply 4s ease-in-out infinite; }
+      .layer { animation: lift 8s ease-in-out infinite; }
+      .image { animation-delay: -4s; }
+    }
+    @keyframes send {
+      0% { stroke-dashoffset: 4; opacity: 0; }
+      3%,30% { opacity: 1; }
+      34%,100% { stroke-dashoffset: -100; opacity: 0; }
+    }
+    @keyframes reply {
+      0%,65% { stroke-dashoffset: 4; opacity: 0; }
+      72%,94% { opacity: 1; }
+      100% { stroke-dashoffset: -100; opacity: 0; }
+    }
+    @keyframes lift { 0%,9%,31%,100% { transform: translateY(0); } 18% { transform: translateY(-7px); } }
     @media (max-width: 570px) {
       .stage { font-size: 31px; }
       .detail { font-size: 26px; }
     }
-    @keyframes pass {
-      0% { stroke-dashoffset: 10; opacity: 0; }
-      8%, 56% { opacity: 1; }
-      66%, 100% { stroke-dashoffset: -90; opacity: 0; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .flow { animation: none; opacity: 0; }
-    }
   </style>
   <defs>
-    <linearGradient id="text"><stop stop-color="#00F5D4"/><stop offset="1" stop-color="#808BFF"/></linearGradient>
-    <linearGradient id="vision"><stop stop-color="#A855F7"/><stop offset="1" stop-color="#808BFF"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#6366F1" stop-opacity=".22"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
-    <path id="rag" pathLength="100" d="M103 56H424C518 56 494 126 580 126H626"/>
-    <path id="cv" pathLength="100" d="M103 202H424C518 202 494 126 580 126H626"/>
-    <path id="out" pathLength="100" d="M626 126H878"/>
+    <linearGradient id="mint"><stop stop-color="#0A686C"/><stop offset=".55" stop-color="#40D7C0"/><stop offset="1" stop-color="#9CFFE0"/></linearGradient>
+    <linearGradient id="peach"><stop stop-color="#9C2C6E"/><stop offset=".55" stop-color="#FF7654"/><stop offset="1" stop-color="#FFDC98"/></linearGradient>
+    <linearGradient id="iris"><stop stop-color="#7640AD"/><stop offset=".65" stop-color="#E465BF"/><stop offset="1" stop-color="#F9A1A9"/></linearGradient>
+    <linearGradient id="cold"><stop stop-color="#64F8D3"/><stop offset="1" stop-color="#FA82BE"/></linearGradient>
+    <linearGradient id="warm"><stop stop-color="#FFB86B"/><stop offset="1" stop-color="#FA82BE"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#843566" stop-opacity=".37"/><stop offset="1" stop-color="#261935" stop-opacity="0"/></radialGradient>
+    <path id="rag" pathLength="100" d="M103 66H415C499 66 482 142 561 142H626"/>
+    <path id="cv" pathLength="100" d="M103 215H415C499 215 482 142 561 142H626"/>
+    <path id="out" pathLength="100" d="M626 142H878"/>
+    <path id="plane" d="M-37 0L0 -18L37 0V5L0 23L-37 5Z"/>
+    <path id="top" d="M-37 0L0 -18L37 0L0 18Z"/>
+    <g id="chip">
+      <use xlink:href="#plane" fill="url(#iris)" stroke="#EE93E9"/>
+      <use xlink:href="#top" fill="#421D53"/>
+      <path d="M-27 0L0 -13L27 0L0 13Z" fill="url(#iris)"/>
+    </g>
+    <g id="server">
+      <path d="M-35 -3L0 -20L35 -3V11L0 28L-35 11Z" fill="#402457" stroke="#AF80DA" stroke-width="1.5"/>
+      <path d="M0 13L35 -3V11L0 28Z" fill="#2A193D"/>
+      <use xlink:href="#top" y="-3" fill="url(#iris)"/>
+      <path d="M-29 7L-13 15" stroke="#FBB5DD" stroke-width="2"/>
+      <path d="M22 10L29 7" stroke="#68FFDB" stroke-width="3"/>
+    </g>
   </defs>
-  <rect width="1000" height="322" rx="19" fill="#0B0F19"/>
-  <ellipse cx="633" cy="126" rx="211" ry="157" fill="url(#glow)"/>
+  <rect width="1000" height="336" rx="19" fill="#100D1C"/>
+  <ellipse cx="659" cy="149" rx="319" ry="168" fill="url(#glow)"/>
   <g fill="none" stroke-linejoin="round" stroke-linecap="round">
-    <g stroke-width="2.5" opacity=".76">
-      <use xlink:href="#rag" stroke="url(#text)"/>
-      <use xlink:href="#cv" stroke="url(#vision)"/>
-      <use xlink:href="#out" stroke="#818CF8"/>
+    <g stroke-width="2.5" opacity=".8">
+      <use xlink:href="#rag" stroke="url(#cold)"/>
+      <use xlink:href="#cv" stroke="url(#warm)"/>
+      <use xlink:href="#out" stroke="#F082BE"/>
     </g>
     <g stroke-width="4.5">
-      <use xlink:href="#rag" class="flow" stroke="#AAFFF4"/>
-      <use xlink:href="#cv" class="flow photo" stroke="#EAC3FF"/>
-      <use xlink:href="#out" class="flow response" stroke="#C6DCFF"/>
+      <use xlink:href="#rag" class="flow input" stroke="#B9FFED"/>
+      <use xlink:href="#cv" class="flow input vision" stroke="#FFE0AA"/>
+      <use xlink:href="#out" class="flow output" stroke="#FFE6F8"/>
     </g>
     <g stroke-width="3">
-      <path stroke="#00F5D4" d="M213 49L221 56L213 63"/>
-      <path stroke="#C583FF" d="M213 195L221 202L213 209"/>
-      <path stroke="#9BA6FF" d="M556 119L564 126L556 133M748 119L756 126L748 133"/>
+      <path stroke="#68FFDB" d="M213 59L221 66L213 73"/>
+      <path stroke="#FFB568" d="M213 208L221 215L213 222"/>
+      <path stroke="#FF90BE" d="M551 135L559 142L551 149M748 135L756 142L748 149"/>
     </g>
-    <g stroke-width="2.5">
-      <g transform="translate(103 56)" stroke="#00F5D4">
-        <circle r="31" fill="#0D242E"/>
-        <path d="M-12 -16H3L12 -7V16H-12ZM3 -16V-7H12M-6 0H6M-6 7H3"/>
+    <g transform="translate(103 61) skewY(-12)" stroke-width="2">
+      <rect x="-14" y="-29" width="42" height="54" rx="5" fill="#08363D" stroke="#34C9B4"/>
+      <rect x="-21" y="-26" width="42" height="54" rx="5" fill="#155858" stroke="#62EACA"/>
+      <rect x="-28" y="-23" width="42" height="54" rx="5" fill="url(#mint)" stroke="#BFFEEA"/>
+      <path d="M-19 -9H4M-19 0H4M-19 9H-4" stroke="#0B3945" stroke-width="3"/>
+    </g>
+    <g transform="translate(332 61)" stroke="#78FFDF" stroke-width="1.7">
+      <use xlink:href="#plane" y="11" fill="#0F525B"/>
+      <use xlink:href="#plane" y="-3" fill="#116E72"/>
+      <g class="layer">
+        <use xlink:href="#plane" y="-17" fill="#165259"/>
+        <use xlink:href="#top" y="-17" fill="url(#mint)"/>
+        <path d="M-24 -17L0 -29L24 -17L0 -5ZM-12 -23L12 -11M12 -23L-12 -11" stroke="#0A605D"/>
       </g>
-      <g transform="translate(332 56)" stroke="#00F5D4">
-        <circle r="31" fill="#0D242E"/>
-        <ellipse cx="-3" cy="-10" rx="13" ry="5"/>
-        <path d="M-16 -10V8C-16 12 -9 14 -4 14M10 -10V-4M-16 -1Q-12 4 -3 4"/>
-        <circle cx="7" cy="7" r="7"/><path d="M12 12L18 18"/>
+    </g>
+    <g transform="translate(103 215) skewY(-12)" stroke-width="2">
+      <rect x="-23" y="-29" width="56" height="46" rx="5" fill="#B14B4D" stroke="#FFBD71"/>
+      <rect x="-32" y="-21" width="56" height="46" rx="5" fill="#411F47" stroke="#FFD187"/>
+      <path d="M-28 17L-12 -2L-1 10L7 2L20 17V21H-28Z" fill="url(#peach)"/>
+      <circle cx="9" cy="-9" r="5" fill="#FFD78E"/>
+    </g>
+    <g transform="translate(332 215)" stroke="#FFAB77" stroke-width="1.7">
+      <use xlink:href="#plane" y="11" fill="#662045"/>
+      <use xlink:href="#plane" y="-3" fill="#AB4654"/>
+      <g class="layer image">
+        <use xlink:href="#plane" y="-17" fill="#9D3A39"/>
+        <use xlink:href="#top" y="-17" fill="url(#peach)"/>
+        <ellipse cy="-17" rx="14" ry="7" fill="#441938" stroke="#FFF3C4"/>
+        <ellipse cy="-17" rx="6" ry="3" fill="#FFB365"/>
       </g>
-      <g transform="translate(103 202)" stroke="#C583FF">
-        <circle r="31" fill="#241737"/>
-        <rect x="-16" y="-13" width="32" height="26" rx="3"/>
-        <path d="M-15 10L-3 -1L3 4L9 -2L16 6"/><circle cx="-7" cy="-5" r="2.4"/>
+    </g>
+    <g transform="translate(626 142) scale(1.18)">
+      <use xlink:href="#chip" y="10"/>
+      <use xlink:href="#chip" y="-8"/>
+      <g transform="translate(0 -19)">
+        <use xlink:href="#plane" fill="#952771" stroke="#FFA0CE"/>
+        <use xlink:href="#top" fill="#351E43" stroke="#F2B5FF" stroke-width="1.6"/>
+        <path d="M-10 -4L-19 0L-10 4M10 -4L19 0L10 4M4 -8L-4 8" stroke="#FFB4DF" stroke-width="2.5"/>
       </g>
-      <g transform="translate(332 202)" stroke="#C583FF">
-        <circle r="31" fill="#241737"/>
-        <path d="M0 -15L18 -6L0 3L-18 -6ZM-18 1L0 10L18 1M-18 8L0 17L18 8"/>
-      </g>
-      <g transform="translate(626 126)" stroke="#A7B3FF">
-        <circle r="41" opacity=".32"/>
-        <circle r="33" fill="#1F254B"/>
-        <path d="M-9 -8L-18 0L-9 8M9 -8L18 0L9 8M4 -14L-4 14"/>
-      </g>
-      <g transform="translate(878 126)" stroke="#A7B3FF">
-        <circle r="33" fill="#1D2144"/>
-        <path d="M-10 11H12A8 8 0 0 0 12 -5A13 13 0 0 0 -13 -4A8 8 0 0 0 -10 11Z"/>
-        <path stroke="#00F5D4" d="M-11 3H-7L-4 -4L1 6L4 0H10"/>
-      </g>
+    </g>
+    <g transform="translate(878 142)">
+      <use xlink:href="#server" y="14"/><use xlink:href="#server" y="-5"/><use xlink:href="#server" y="-24"/>
+      <path d="M-21 -28H-10L-5 -33L3 -20L9 -28H21" stroke="#491535" stroke-width="2.5"/>
     </g>
   </g>
   <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
-    <g class="stage" font-weight="700" font-size="26" fill="#EFF5FF">
-      <text x="103" y="119">Documents</text>
-      <text x="332" y="119">Agentic RAG</text>
-      <text x="103" y="265">Images</text>
-      <text x="332" y="265">Vision model</text>
-      <text x="626" y="202">Inference API</text>
-      <text x="878" y="202">AWS</text>
+    <g class="stage" font-weight="700" font-size="26" fill="#FFF7F2">
+      <text x="103" y="127">Documents</text>
+      <text x="332" y="127">Agentic RAG</text>
+      <text x="103" y="277">Images</text>
+      <text x="332" y="277">Vision model</text>
+      <text x="626" y="222">Inference API</text>
+      <text x="878" y="222">AWS</text>
     </g>
-    <g class="detail" font-size="22" fill="#B4C6E7">
-      <text x="103" y="148">Split + embed</text>
-      <text x="332" y="148">FAISS + LLM</text>
-      <text x="103" y="294">Resize + scale</text>
-      <text x="332" y="294">VGG16 + SVM</text>
-      <text x="626" y="232">FastAPI / Flask</text>
-      <text x="878" y="232">Latency + errors</text>
+    <g class="detail" font-size="22" fill="#D1C9DE">
+      <text x="103" y="156">Split + embed</text>
+      <text x="332" y="156">FAISS + LLM</text>
+      <text x="103" y="306">Resize + scale</text>
+      <text x="332" y="306">VGG16 + SVM</text>
+      <text x="626" y="252">FastAPI / Flask</text>
+      <text x="878" y="252">Latency + errors</text>
     </g>
   </g>
 </svg>

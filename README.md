@@ -1,4 +1,4 @@
-[![Pritik Kumar Mohanty — AI Engineer | LLM & RAG Systems | Backend Architect](assets/hero.svg)](https://github.com/PRITIK03/Integrated-Satellite-GIS-Pollution-Detection-and-Alert-System)
+![Pritik Kumar Mohanty — AI Engineer | LLM & RAG Systems | Backend Architect. Every answer owes you a source.](assets/hero.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pritikkumar">LinkedIn</a> ·
@@ -7,30 +7,51 @@
   <img src="assets/discord.svg" alt="Discord username hector._2" width="138" align="middle">
 </p>
 
-I’m an **AI/ML engineering intern at TC Consulting Services**. I build Python APIs for computer vision and agentic RAG. In [Veritas](https://github.com/PRITIK03/veritas-agent), you can trace an answer back to its sources, see how the verifier judged it and check the estimated cost.
+I’m an **AI/ML intern at TC Consulting Services**, where I help plan AWS deployments and design approval workflows for internal AI tools. I build Python services for computer vision and agentic RAG. In [Veritas](https://github.com/PRITIK03/veritas-agent), you can follow an answer back to the passages the model used.
 
 ![2024 · Computer vision → 2025 · Backend and APIs → 2026 · Agentic AI and AWS](assets/journey.svg)
 
 <details>
-<summary><strong>Internships and early work</strong></summary>
+<summary><strong>Experience &amp; education</strong></summary>
 
-- **TC Consulting Services** · AI/ML engineering intern since October 2026.
-- **Sciqus Infotech / SciqusAMS** · Software engineering trainee, February–August 2026. I worked on ML deployment and monitoring, including [real-time churn detection](https://github.com/PRITIK03/Unsupervised-real-time-customer-churn-detection-using-Online-Isolation-Forest-with-continuous-incre).
+- **TC Consulting Services** · AI/ML intern, October 2026–present. I’m designing a submission and review workflow for an internal catalog of AI skills and plugins.
+- **Sciqus Infotech** · AI engineering trainee, February–August 2026. I built a [churn detection system](https://github.com/PRITIK03/Unsupervised-real-time-customer-churn-detection-using-Online-Isolation-Forest-with-continuous-incre) with scheduled model updates, configurable thresholds and a monitoring dashboard.
 - **Zetheta Algorithms** · Quantitative research intern, January–February 2026. I simulated extreme market conditions and studied when correlations between assets break down.
-- **Bluestock** · Software development intern starting July 2025.
-- **Unified Mentor** · Data science intern, January–March 2025.
+- **Bluestock** · Software development intern, starting July 2025. I built REST APIs in Python and Flask.
+- **Unified Mentor** · Data science intern, January–March 2025. I built price prediction and recommendation models.
 
-I earned my B.Tech at N. K. Orchid College of Engineering and Technology, Solapur, in 2026.
+**B.Tech in Artificial Intelligence and Data Science** · N. K. Orchid College of Engineering and Technology, Solapur, 2026.
+
+</details>
+
+<details>
+<summary><strong>Churn detection</strong> · Is 20 a quiet week?</summary>
+
+Two customers record 20 events this week. One usually records 20. The other usually records 60. Which account would you check first?
+
+*Illustrative weekly counts using fictional customer data.*
+
+![Illustrative data. Customer A stays near 20 events per week. Customer B drops from 60 to 20.](assets/baselines.svg)
+
+At Sciqus, I switched from a single population baseline to two exponentially weighted moving averages per customer. The short-term average responds quickly to changes. The long-term average tracks the account’s usual activity.
 
 </details>
 
 ## Research & competitions
 
-I worked on the research behind our [solar panel dust detector](https://github.com/PRITIK03/Hybrid-VGG16-SVM-Framework-for-Automated-Dust-Detection-on-Solar-Panels-Advancing-Energy-Efficiency) and connected the model to its web interface. In 2025 the project placed **second at PCCOER** and went on to win **first at Karmayogi Institute of Technology**.
+- **[HyperRouteX](https://doi.org/10.1109/CIPHER70417.2026.11523859)** · I co-authored this paper on AI traffic control, presented at CIPHER 2026 at NIT Jalandhar.
+- **[Remedy AI](https://doi.org/10.1109/ICONAT66879.2025.11362542)** · Our paper on symptom analysis and nutrition guidance appeared in the IEEE ICONAT 2025 proceedings.
 
-- **Utility patent** · A system that monitors dust on solar panels and sends cleaning alerts.
-- **IEEE papers** · [Remedy AI, ICONAT 2025](https://doi.org/10.1109/ICONAT66879.2025.11362542) and [HyperRouteX, CIPHER 2026](https://doi.org/10.1109/CIPHER70417.2026.11523859).
-- **CodeRush 1.0** · With team InsightMiners, I built a [pollution map](https://github.com/PRITIK03/InsightMiners_Coderush-1.0) to track PM₂.₅ and NO₂.
+I built a [solar panel dust detector](https://github.com/PRITIK03/Hybrid-VGG16-SVM-Framework-for-Automated-Dust-Detection-on-Solar-Panels-Advancing-Energy-Efficiency) using VGG16 features, an SVM and **1,000+ real-world images**. Our utility patent application for monitoring dust and sending cleaning alerts was published in April 2025.
+
+<details>
+<summary><strong>Competition results &amp; hackathons</strong></summary>
+
+- **First place** at Karmayogi Institute of Technology and **second place** at PCCOER for solar panel dust detection. I helped with research and connected the model to the web interface.
+- **Top-two finalist** at SVERI, Pandharpur.
+- **CodeRush 1.0** · With team InsightMiners, I built a [pollution map](https://github.com/PRITIK03/InsightMiners_Coderush-1.0) to track PM₂.₅ and NO₂. My [satellite GIS work](https://github.com/PRITIK03/Integrated-Satellite-GIS-Pollution-Detection-and-Alert-System) also explores how pollution risk changes over time.
+
+</details>
 
 ## How I build AI systems
 
@@ -50,12 +71,12 @@ I worked on the research behind our [solar panel dust detector](https://github.c
 
 | Area | Tools |
 | --- | --- |
-| **AI/ML & LLMs** | LangChain, LangGraph, FAISS, Gemini, TensorFlow, scikit-learn, OpenCV |
-| **Backend & APIs** | Python, FastAPI, Flask, SQLAlchemy, REST, Docker |
-| **Cloud & Data** | AWS, Terraform, PostgreSQL, pgvector, MySQL |
+| **AI/ML & LLMs** | LangChain, LangGraph, FAISS, scikit-learn, TensorFlow, SHAP |
+| **Backend & APIs** | Python, FastAPI, Flask, Pydantic, Docker, pytest |
+| **Cloud & Data** | AWS, Terraform, PostgreSQL, pgvector, Redis, MySQL |
 | **Frontend** | TypeScript, React, Next.js, Tailwind CSS, Streamlit |
 
-For document processing, I use Python and Streamlit to [compare files and highlight changes](https://github.com/PRITIK03/doc-analyzer-pro). For cloud planning, [InfraMind](https://github.com/PRITIK03/Infra-Mind) sizes AWS resources and exports Terraform configuration.
+For document processing, I use Python and Streamlit to [compare files and highlight changes](https://github.com/PRITIK03/doc-analyzer-pro). For cloud planning, [InfraMind](https://github.com/PRITIK03/Infra-Mind) uses live AWS pricing to size compute, database and cache resources. It exports Terraform configuration for review.
 
 </details>
 

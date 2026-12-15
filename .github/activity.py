@@ -112,9 +112,9 @@ def render(source, repos):
 <title id="title">GitHub activity from {start} to {end}</title>
 <desc id="desc">{total:,} contributions over {sum(active)} active days. Streaks cover this calendar. Language shares are by bytes across public, non-fork repositories.</desc>
 <style>
-text {{ font: 26px "Segoe UI", Arial, sans-serif; fill: #BDCAE5; }}
-.heading {{ font-weight: 700; font-size: 31px; fill: #F0F6FF; }}
-.value {{ text-anchor: end; font-weight: 700; fill: #F0F6FF; }}
+text {{ font: 26px "Segoe UI", Arial, sans-serif; fill: #D1C9DE; }}
+.heading {{ font-weight: 700; font-size: 31px; fill: #FFF7F2; }}
+.value {{ text-anchor: end; font-weight: 700; fill: #FFF7F2; }}
 @media (prefers-reduced-motion: no-preference) {{
   .light {{ animation: pass 13s cubic-bezier(.35, 0, .65, 1) -2s infinite; }}
 }}
@@ -128,12 +128,12 @@ text {{ font: 26px "Segoe UI", Arial, sans-serif; fill: #BDCAE5; }}
 }}
 {colors}
 </style>
-<rect width="1280" height="596" rx="22" fill="#0B0F19"/>
-<path d="M426 41V207M853 41V207" stroke="#29334F" stroke-width="2"/>
+<rect width="1280" height="596" rx="22" fill="#100D1C"/>
+<path d="M426 41V207M853 41V207" stroke="#3F354F" stroke-width="2"/>
 <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-  <path stroke="#00F5D4" d="M47 58H55L61 40L70 68L76 51H84"/>
-  <path stroke="#969CFF" d="M490 37L474 57H488L484 71L505 49H490Z"/>
-  <path stroke="#C587FF" d="M906 45L895 55L906 65M923 45L934 55L923 65M919 39L910 71"/>
+  <path stroke="#68FFDB" d="M47 58H55L61 40L70 68L76 51H84"/>
+  <path stroke="#FF9774" d="M490 37L474 57H488L484 71L505 49H490Z"/>
+  <path stroke="#F989CA" d="M906 45L895 55L906 65M923 45L934 55L923 65M919 39L910 71"/>
 </g>
 <text class="heading" x="100" y="65">GitHub stats</text>
 <text class="heading" x="522" y="65">Streaks</text>
@@ -151,9 +151,9 @@ text {{ font: 26px "Segoe UI", Arial, sans-serif; fill: #BDCAE5; }}
     <use xlink:href="#skyline"/>
   </mask>
   <linearGradient id="sunlight">
-    <stop stop-color="#A0DCFF" stop-opacity="0"/>
-    <stop offset=".5" stop-color="#DBFDFF" stop-opacity=".25"/>
-    <stop offset="1" stop-color="#8ACDFF" stop-opacity="0"/>
+    <stop stop-color="#A4F9FF" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#FFF8D5" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#FF9169" stop-opacity="0"/>
   </linearGradient>
 </defs>
 <g mask="url(#faces)">

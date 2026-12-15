@@ -1,10 +1,10 @@
 {
   "type": "normal",
   "fileName": "skyline.svg",
-  "backgroundColor": "#0B0F19",
-  "foregroundColor": "#E7F0FF",
-  "strongColor": "#00F5D4",
-  "weakColor": "#AEBCDA",
-  "radarColor": "#A855F7",
-  "contribColors": ["#253150", "#5354B9", "#A855F7", "#50ACFF", "#00F5D4"]
+  "backgroundColor": "#100D1C",
+  "foregroundColor": "#FFF6F1",
+  "strongColor": "#68FFDB",
+  "weakColor": "#C4B8CF",
+  "radarColor": "#FF7199",
+  "contribColors": ["#302944", "#7347AC", "#FF7199", "#FFA453", "#68FFDB"]
 }
