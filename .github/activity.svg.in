@@ -13,6 +13,7 @@
   }
   @media (prefers-reduced-motion: no-preference) {
     .week { animation: ripple 12s ease-in-out infinite; }
+    .reflection { animation: reflect 12s linear infinite; }
     .meteor { animation: arc 15s ease-in -.5s infinite; }
     .distant { animation-delay: -8s; }
     .shine { animation: flicker 4.6s ease-in-out infinite alternate; }
@@ -21,10 +22,21 @@
     .haze { animation: drift 16s ease-in-out -8s infinite alternate; }
     .car { animation: commute 20s linear -9s infinite alternate; }
     .cabin { animation: sway 4s ease-in-out infinite alternate; }
+    .flock { animation: fly 32s linear -5s infinite; }
+    .flight { animation: soar 32s ease-in-out -5s infinite; }
+    .wings { animation: flap 1.4s ease-in-out infinite; }
+    .trailing { animation-delay: -.48s; }
+    .distant-bird { animation-delay: -.89s; }
   }
   @keyframes ripple {
-    0%,14%,100% { transform: translateY(0); }
-    7% { transform: translateY(-7px); }
+    0%,14%,100% { transform: translateY(0); stroke-width: 1; }
+    7% { transform: translateY(-7px); stroke-width: 2.5; }
+  }
+  /* The rail catches the crest of the existing 53-week wave. */
+  @keyframes reflect {
+    0% { stroke-dashoffset: 15.3; opacity: 0; }
+    7%,55% { opacity: .92; }
+    58.6%,100% { stroke-dashoffset: -100; opacity: 0; }
   }
   @keyframes arc {
     0% { transform: translateX(0); opacity: 0; }
@@ -35,17 +47,31 @@
   @keyframes sink { from { transform: translateY(-6px); } to { transform: translateY(12px); } }
   @keyframes drift { from { transform: translateX(-28px); } to { transform: translateX(32px); } }
   @keyframes sway { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
-  /* Samples of the cable's shallow parabola, relative to its midpoint. */
+  /* The swifts return behind the ridgeline between passes. */
+  @keyframes fly {
+    0% { transform: translateX(-200px); }
+    38%,100% { transform: translateX(233px); }
+  }
+  @keyframes soar {
+    0%,38%,100% { transform: translateY(79px); }
+    19% { transform: translateY(0); }
+  }
+  @keyframes flap {
+    0%,32%,100% { transform: scaleY(1); }
+    48% { transform: scaleY(-.58); }
+    66% { transform: scaleY(.8); }
+  }
+  /* Ease out of each station, matching cruise speed at the joins. */
   @keyframes commute {
-    0%,6% { transform: translate(-240px,-18px); }
-    17% { transform: translate(-180px,-10.125px); }
-    28% { transform: translate(-120px,-4.5px); }
-    39% { transform: translate(-60px,-1.125px); }
+    0%,5% { transform: translate(-240px,-18px); animation-timing-function: cubic-bezier(.333,0,.667,.333); }
+    23% { transform: translate(-180px,-10.125px); }
+    32% { transform: translate(-120px,-4.5px); }
+    41% { transform: translate(-60px,-1.125px); }
     50% { transform: translate(0,0); }
-    61% { transform: translate(60px,-1.125px); }
-    72% { transform: translate(120px,-4.5px); }
-    83% { transform: translate(180px,-10.125px); }
-    94%,100% { transform: translate(240px,-18px); }
+    59% { transform: translate(60px,-1.125px); }
+    68% { transform: translate(120px,-4.5px); }
+    77% { transform: translate(180px,-10.125px); animation-timing-function: cubic-bezier(.333,.667,.667,1); }
+    95%,100% { transform: translate(240px,-18px); }
   }
 </style>
 <defs>
@@ -84,6 +110,7 @@
   <g id="star">
     <path fill="#FFFAD4" d="M0-8L1.6-1.8L7 0L1.6 1.8L0 8L-1.6 1.8L-7 0L-1.6-1.8Z"/>
   </g>
+  <path id="swift" fill="#28163D" d="M-13-6Q-5-7 0-2Q5-7 13-6Q5-4 0 2Q-5-4-13-6Z"/>
   <g id="comet">
     <path fill="url(#tail)" d="M0-1.8L75 0L0 1.8Z"/>
     <circle r="6" fill="#8DDCFF" opacity=".19"/><circle r="2.6" fill="#FFFCE3"/>
@@ -102,6 +129,15 @@
   <g class="haze" fill="url(#mist)" opacity=".46">
     <path d="M719 299L803 294L824 297L902 299ZM757 305L834 302L870 305Z"/>
     <path d="M930 321L998 316L1030 319L1126 321ZM954 326L1049 323L1080 326Z"/>
+  </g>
+  <g transform="translate(911 288)">
+    <g class="flock">
+      <g class="flight">
+        <use xlink:href="#swift" class="wings"/>
+        <g transform="translate(-29 12) scale(.76)"><use xlink:href="#swift" class="wings trailing"/></g>
+        <g transform="translate(-44 -6) scale(.56)"><use xlink:href="#swift" class="wings distant-bird"/></g>
+      </g>
+    </g>
   </g>
   <path fill="#452674" d="M0 320L65 294L154 340L241 325L359 386L462 356L539 367L626 329L679 343L754 313L892 388L993 359L1073 317L1157 333L1280 278V444H0Z"/>
   <path fill="#AA508C" opacity=".55" d="M65 294L154 340L115 330ZM626 329L679 343L646 342ZM754 313L892 388L809 352L794 338ZM1073 317L992 360L1046 339ZM1280 278L1157 333L1235 308Z"/>
@@ -136,6 +172,7 @@
   <path fill="#241943" stroke="#483165" stroke-width="2" d="M39 475L1099 581L1241 462V474L1099 593L39 487Z"/>
   <path fill="#14112A" stroke="url(#rim)" stroke-width="2" d="M39 475L180 356L1241 462L1099 581Z"/>
   <path fill="none" stroke="url(#rim)" opacity=".55" stroke-width="3" d="M39 487L1099 593L1241 474"/>
+  <path class="reflection" d="M39 487L1099 593" pathLength="100" stroke="#FFF6DD" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 120" opacity="0"/>
   $skyline
 </g>
 <path d="M418 40V196M828 40V196" stroke="#3A304F" stroke-width="2"/>

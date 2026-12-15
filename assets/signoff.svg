@@ -2,14 +2,22 @@
   <title id="title">Send me the edge case I missed.</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .plane { animation: sail 5s ease-in-out infinite; }
-      .trail { animation: drift 5s linear infinite; }
+      .plane { animation: sail 7s ease-in-out infinite; }
+      .trail { animation: drift 7s linear infinite; }
+      .message { animation: send 7s ease-in-out infinite; }
     }
     @keyframes sail {
-      0%,100% { transform: translate(-3px,3px) rotate(3deg); }
-      50% { transform: translate(4px,-4px) rotate(-4deg); }
+      0%,100% { transform: translate(-2px,2px) rotate(2deg); }
+      30% { transform: translate(-5px,4px) rotate(5deg); }
+      55% { transform: translate(7px,-6px) rotate(-7deg); }
+      77% { transform: translate(3px,-2px) rotate(-1deg); }
     }
     @keyframes drift { to { stroke-dashoffset: -56; } }
+    @keyframes send {
+      0% { stroke-dashoffset: 6; opacity: 0; }
+      9%,40% { opacity: 1; }
+      48%,100% { stroke-dashoffset: -100; opacity: 0; }
+    }
   </style>
   <defs>
     <linearGradient id="dawn">
@@ -19,7 +27,10 @@
   <rect width="910" height="84" rx="19" fill="url(#dawn)"/>
   <path d="M38 32L49 43L38 54M56 54H70" stroke="#FFAB64" stroke-width="4" fill="none" stroke-linecap="round"/>
   <text x="96" y="53" font-family="Segoe UI, Arial, sans-serif" font-size="33" font-weight="600" textLength="524" lengthAdjust="spacingAndGlyphs" fill="#FFF5EE">Send me the <tspan fill="#FF91C2">edge case</tspan> I missed.</text>
-  <path class="trail" d="M649 48C722 10 762 74 721 64S768 20 821 43" stroke="#66F2E1" stroke-width="2.5" stroke-dasharray="7 7" fill="none"/>
+  <g fill="none" stroke-linecap="round">
+    <path class="trail" d="M649 48C722 10 762 74 721 64S768 20 821 43" stroke="#66F2E1" stroke-width="2.5" stroke-dasharray="7 7"/>
+    <path class="message" d="M649 48C722 10 762 74 721 64S768 20 821 43" pathLength="100" stroke="#FFF1AF" stroke-width="5" stroke-dasharray="6 106" opacity="0"/>
+  </g>
   <g transform="translate(845 43)">
     <g class="plane">
       <path d="M-31-5L30-24L6 25L-6 8L-17 18L-15 3Z" fill="#6FFFE2"/>

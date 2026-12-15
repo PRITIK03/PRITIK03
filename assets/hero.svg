@@ -11,7 +11,8 @@
       .compact { display: inline; font-size: 30px; }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .packet { stroke-dasharray: 9 93; animation: trace 8.4s linear infinite; animation-delay: var(--delay); }
+      /* Six connected 100-unit paths carry a single continuous highlight. */
+      .packet { opacity: 1; stroke-dasharray: 10 590; animation: trace 8.4s linear infinite; animation-delay: var(--delay); }
       .part-0 { --delay: 0s; }
       .part-1 { --delay: -7s; }
       .part-2 { --delay: -5.6s; }
@@ -19,10 +20,12 @@
       .part-4 { --delay: -2.8s; }
       .part-5 { --delay: -1.4s; }
       .float { animation: balance 11s ease-in-out infinite; }
-      #front0 stop:nth-child(2) { animation: amber 8.4s ease-in-out infinite; }
-      #front1 stop:nth-child(2) { animation: ice 8.4s ease-in-out -2.8s infinite; }
-      #front2 stop:nth-child(2) { animation: iris 8.4s ease-in-out -5.6s infinite; }
+      #front0 stop:nth-child(2) { animation: amber 8.4s ease-in-out -1s infinite; }
+      #front1 stop:nth-child(2) { animation: ice 8.4s ease-in-out -3.8s infinite; }
+      #front2 stop:nth-child(2) { animation: iris 8.4s ease-in-out -6.6s infinite; }
       .stream { animation: transfer 8.4s ease-in-out infinite; stroke-dasharray: 3 100; }
+      .ping { animation: ping 8.4s ease-out 2.72s infinite; }
+      .exit { animation-delay: 5.77s; }
       .cursor { animation: breathe 2.6s ease-in-out infinite; }
       .line { animation: shift 16s ease-in-out infinite; }
       .search { animation-delay: -12s; }
@@ -35,10 +38,11 @@
       98.5% { opacity: 0; transform: translateY(5px); }
       100% { opacity: 1; transform: translateY(0); }
     }
-    @keyframes trace {
-      0% { stroke-dashoffset: 9; opacity: 0; }
-      1%,15% { opacity: 1; }
-      17%,100% { stroke-dashoffset: -93; opacity: 0; }
+    @keyframes trace { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -600; } }
+    @keyframes ping {
+      0% { transform: scale(.5); opacity: 0; }
+      2% { opacity: .85; }
+      13%,100% { transform: scale(2.3); opacity: 0; }
     }
     @keyframes balance {
       0%,100% { transform: translateY(-4px) rotate(-7deg); }
@@ -175,6 +179,10 @@
     <use xlink:href="#point" x="649" y="306" color="#FF8263"/>
     <use xlink:href="#point" x="753" y="192" color="#FF69C6"/>
     <use xlink:href="#point" x="1066" y="99" color="#96F6FF"/>
+    <g fill="none" stroke-width="1.2">
+      <g transform="translate(649 306)"><circle class="ping" r="7" stroke="#FF9D81" opacity="0"/></g>
+      <g transform="translate(1066 99)"><circle class="ping exit" r="7" stroke="#96F6FF" opacity="0"/></g>
+    </g>
     <g transform="translate(878 214) rotate(13)">
       <g class="float">
         <g stroke-width="57" fill="none" filter="url(#soft)" opacity=".39">

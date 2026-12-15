@@ -8,7 +8,9 @@
       .car { animation: cross 8s linear -.8s infinite; }
       .signal { animation: stop 8s ease-in-out -.8s infinite; }
       .beat { animation: pulse 8s ease-in-out -.8s infinite; }
+      .trace { animation: trace 8s linear -.8s infinite; }
       .scan { animation: inspect 8s ease-in-out -.8s infinite; }
+      .detection { animation: detect 8s ease-in-out -.8s infinite; }
     }
     @keyframes cross {
       0% { transform: translate(0,0); opacity: 0; }
@@ -24,10 +26,19 @@
       37% { transform: scale(1.085); }
       46% { transform: scale(1.045); }
     }
+    @keyframes trace {
+      0%,30% { stroke-dashoffset: 8; opacity: 0; }
+      34%,50% { opacity: 1; }
+      54%,100% { stroke-dashoffset: -100; opacity: 0; }
+    }
     @keyframes inspect {
       0%,51% { transform: translateX(0); opacity: 0; }
       57%,81% { opacity: 1; }
       89%,100% { transform: translateX(180px); opacity: 0; }
+    }
+    @keyframes detect {
+      0%,74%,99%,100% { opacity: 0; }
+      79%,91% { opacity: 1; }
     }
   </style>
   <defs>
@@ -114,7 +125,11 @@
       <path d="M-5 1L44 21L0 56Z" fill="#8D2A9B"/>
       <path d="M0-32L29-24L-5 1Z" fill="#FF4D90"/>
     </g>
-    <path d="M-106 13H-48L-33-3L-21 13H-9L2-16L15 25L25 6L32 13H106" fill="none" stroke="#FFF5D9" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.5"/>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path id="ecg" pathLength="100" d="M-106 13H-48L-33-3L-21 13H-9L2-16L15 25L25 6L32 13H106"/>
+      <use xlink:href="#ecg" stroke="#FFF5D9" stroke-width="4.5"/>
+      <use xlink:href="#ecg" class="trace" stroke="#72FFE0" stroke-width="6" stroke-dasharray="8 108" opacity="0"/>
+    </g>
   </g>
 
   <!-- A band of light sweeps across the photovoltaic cells. -->
@@ -136,6 +151,7 @@
         <rect x="-38" width="34" height="88" fill="url(#light)"/>
         <path d="M-4 0V88" stroke="#FBFFD9" stroke-width="3"/>
       </g>
+      <path class="detection" opacity="0" d="M92 35V26H102M120 26H130V35M130 50V59H120M102 59H92V50" fill="none" stroke="#FFF2AC" stroke-width="3" stroke-linecap="round"/>
     </g>
   </g>
   <text x="167" y="201">Traffic control</text>

@@ -13,8 +13,9 @@
       .comet { animation: follow 9s linear infinite; }
       .phase { animation: light 9s ease-in-out infinite; }
       .symbol { animation: lift 9s ease-in-out infinite; }
-      .backend .phase, .backend .symbol { animation-delay: -6s; }
-      .cloud .phase, .cloud .symbol { animation-delay: -3s; }
+      .ring { animation: orbit 9s ease-in-out infinite; }
+      .backend .phase, .backend .symbol, .backend .ring { animation-delay: -6s; }
+      .cloud .phase, .cloud .symbol, .cloud .ring { animation-delay: -3s; }
     }
     @keyframes follow {
       0% { stroke-dashoffset: 4; opacity: 0; }
@@ -23,6 +24,11 @@
     }
     @keyframes light { 0%,34%,100% { fill: #FFF7F2; } 12%,22% { fill: currentColor; } }
     @keyframes lift { 0%,34%,100% { transform: translateY(0); } 17% { transform: translateY(-5px); } }
+    @keyframes orbit {
+      0%,11% { stroke-dashoffset: 100; opacity: 0; }
+      15%,23% { opacity: .95; }
+      28%,100% { stroke-dashoffset: 0; opacity: 0; }
+    }
   </style>
   <defs>
     <linearGradient id="route">
@@ -35,6 +41,7 @@
       <circle r="39" fill="#100D1C" stroke="currentColor" stroke-opacity=".28" stroke-width="1.7"/>
       <circle r="35" fill="currentColor" opacity=".10"/>
     </g>
+    <circle id="rim" r="39" pathLength="100" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="100 100" stroke-linecap="round" transform="rotate(180)"/>
     <g id="server">
       <path d="M-25 0L0-11L25 0V8L0 19L-25 8Z" fill="#6D369D" stroke="#F4A8FF" stroke-linejoin="round" stroke-width="1.6"/>
       <path d="M-25 0L0-11L25 0L0 11Z" fill="#E592FF"/>
@@ -49,6 +56,7 @@
   </g>
   <g transform="translate(167 81)" color="#68FFDB">
     <use xlink:href="#station"/>
+    <use xlink:href="#rim" class="ring" opacity="0"/>
     <g class="symbol">
       <path d="M-25-12V-22H-14M14-22H25V-12M-25 12V22H-14M14 22H25V12" stroke="currentColor" fill="none" stroke-width="3"/>
       <path d="M-25 0Q0-29 25 0Q0 29-25 0Z" fill="#169FA0" stroke="currentColor" stroke-width="2"/>
@@ -60,6 +68,7 @@
   </g>
   <g transform="translate(500 81)" class="backend" color="#EFA4FF">
     <use xlink:href="#station"/>
+    <use xlink:href="#rim" class="ring" opacity="0"/>
     <g class="symbol">
       <use xlink:href="#server" y="8"/><use xlink:href="#server" y="-4"/><use xlink:href="#server" y="-16"/>
       <path d="M-10-16L-4-19M-10-16L-4-13M10-16L4-19M10-16L4-13M-2-12L2-20" stroke="#351342" stroke-width="2" fill="none"/>
@@ -69,6 +78,7 @@
   </g>
   <g transform="translate(833 81)" class="cloud" color="#FFB769">
     <use xlink:href="#station"/>
+    <use xlink:href="#rim" class="ring" opacity="0"/>
     <g class="symbol">
       <path d="M-15 12C-31 11-30-11-15-11C-10-31 16-30 18-10C31-7 29 12 16 12Z" fill="#AC4058" stroke="currentColor" stroke-width="2.8"/>
       <path d="M-13 19V3L0-6L13 3V19M0-6V15" fill="none" stroke="#FFE7AD" stroke-width="2.6"/>

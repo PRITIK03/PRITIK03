@@ -9,8 +9,15 @@
       .output { animation: reply 4s ease-in-out infinite; }
       .layer { animation: lift 8s ease-in-out infinite; }
       .image { animation-delay: -4s; }
-      .embedding { animation: sample 8s ease-in-out infinite; }
+      .embedding path { animation: sample 8s ease-in-out infinite; }
+      .embedding path:nth-child(2) { animation-delay: .04s; }
+      .embedding path:nth-child(3) { animation-delay: .08s; }
+      .embedding path:nth-child(4) { animation-delay: .12s; }
+      .embedding path:nth-child(5) { animation-delay: .16s; }
+      .embedding path:nth-child(6) { animation-delay: .20s; }
+      .embedding path:nth-child(7) { animation-delay: .24s; }
       .pixels { animation: scan 8s linear -4s infinite; }
+      .inference { animation: process 4s ease-in-out infinite; }
       .server-trace { animation: received 4s ease-in-out infinite; }
     }
     @keyframes send {
@@ -26,17 +33,21 @@
     @keyframes lift { 0%,9%,31%,100% { transform: translateY(0); } 18% { transform: translateY(-7px); } }
     /* The packet reaches the input features about a second into each route. */
     @keyframes sample {
-      0%,6%,18%,100% { transform: scaleY(.66); opacity: .68; }
-      11% { transform: scaleY(1.16); opacity: 1; }
+      0%,5%,14%,100% { transform: scaleY(.66); opacity: .68; }
+      9% { transform: scaleY(1.16); opacity: 1; }
     }
     @keyframes scan {
       0%,7% { transform: translateX(-24px); opacity: 0; }
       9%,12% { opacity: 1; }
       14%,100% { transform: translateX(24px); opacity: 0; }
     }
+    @keyframes process {
+      0%,51%,80%,100% { transform: translateY(-19px); }
+      65% { transform: translateY(-24px); }
+    }
     @keyframes received {
-      0%,7%,91%,100% { stroke: #491535; }
-      96%,99% { stroke: #FFF9DB; }
+      0%,5%,84%,100% { stroke: #491535; }
+      93% { stroke: #FFF9DB; }
     }
     @media (max-width: 570px) {
       .stage { font-size: 31px; }
@@ -81,8 +92,14 @@
       <use xlink:href="#cv" class="flow input vision" stroke="#FFE0AA"/>
       <use xlink:href="#out" class="flow output" stroke="#FFE6F8"/>
     </g>
-    <g transform="translate(203 66)">
-      <path class="embedding" stroke="url(#mint)" stroke-width="5" d="M-24-5V5M-16-11V11M-8-6V6M0-17V17M8-10V10M16-14V14M24-4V4"/>
+    <g class="embedding" transform="translate(203 66)" stroke-width="5">
+      <path d="M-24-5V5" stroke="#20A69D"/>
+      <path d="M-16-11V11" stroke="#23BFB0"/>
+      <path d="M-8-6V6" stroke="#36CFBB"/>
+      <path d="M0-17V17" stroke="#40D7C0"/>
+      <path d="M8-10V10" stroke="#59EACA"/>
+      <path d="M16-14V14" stroke="#79F8D4"/>
+      <path d="M24-4V4" stroke="#9CFFE0"/>
     </g>
     <g transform="translate(203 215)">
       <rect x="-24" y="-18" width="48" height="36" rx="7" fill="#1B1124"/>
@@ -131,7 +148,7 @@
     <g transform="translate(626 142) scale(1.18)">
       <use xlink:href="#chip" y="10"/>
       <use xlink:href="#chip" y="-8"/>
-      <g transform="translate(0 -19)">
+      <g class="inference" transform="translate(0 -19)">
         <use xlink:href="#plane" fill="#952771" stroke="#FFA0CE"/>
         <use xlink:href="#top" fill="#351E43" stroke="#F2B5FF" stroke-width="1.6"/>
         <path d="M-10 -4L-19 0L-10 4M10 -4L19 0L10 4M4 -8L-4 8" stroke="#FFB4DF" stroke-width="2.5"/>

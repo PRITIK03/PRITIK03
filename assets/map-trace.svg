@@ -5,6 +5,10 @@
       .orbit { animation: hover 6s ease-in-out infinite; }
       .pulse { animation: send 6s cubic-bezier(.38,0,.5,1) -1s infinite; }
       .echo { animation: land 6s ease-out -1s infinite; }
+      .pin { animation: settle 6s ease-in-out -1s infinite; }
+      .stops circle { animation: relay 6s ease-in-out .04s infinite; }
+      .stops circle:nth-child(2) { animation-delay: .69s; }
+      .stops circle:nth-child(3) { animation-delay: 1.26s; }
     }
     @keyframes hover {
       0%,100% { transform: translateY(1.5px) rotate(-3deg); }
@@ -19,6 +23,15 @@
       0%,61% { transform: scale(.25); opacity: 0; }
       64% { opacity: 1; }
       88%,100% { transform: scale(1.15); opacity: 0; }
+    }
+    @keyframes relay {
+      0%,15%,100% { fill: #17132D; }
+      5% { fill: #FFFAD6; }
+    }
+    @keyframes settle {
+      0%,52%,68%,100% { transform: translateY(0); }
+      59% { transform: translateY(-3px); }
+      63% { transform: translateY(1px); }
     }
   </style>
   <defs>
@@ -55,7 +68,7 @@
     <use xlink:href="#signal" transform="translate(0 51) scale(1 -1)" stroke="url(#route)" stroke-dasharray=".1 1.9" stroke-width="1.5" opacity=".56"/>
     <use xlink:href="#signal" class="pulse" stroke="url(#route)" stroke-width="5" stroke-dasharray="5 105" opacity="0"/>
   </g>
-  <g fill="#17132D" stroke-width="2.5">
+  <g class="stops" fill="#17132D" stroke-width="2.5">
     <circle cx="147" cy="13" r="4" stroke="#5EBADA"/><circle cx="242" cy="34" r="4" stroke="#A584FF"/><circle cx="317" cy="20" r="4" stroke="#ED73A9"/>
   </g>
   <path d="M396 47L404 26L419 30L434 24L448 28L453 49L435 45L416 52Z" fill="#35316F" stroke="#A485FF" stroke-width="1.6" stroke-linejoin="round"/>
@@ -63,7 +76,9 @@
   <path d="M400 39L417 43L434 33L449 36M407 28L413 42L408 49" fill="none" stroke="#80D3E6" stroke-width="1.8"/>
   <g transform="translate(425 36)">
     <ellipse class="echo" rx="23" ry="9" fill="none" stroke="#FF987C" stroke-width="2" opacity="0"/>
-    <path d="M0 0C-3-4-12-13-12-20A12 12 0 0 1 12-20C12-13 3-4 0 0Z" fill="url(#pin)" stroke="#CC4165"/>
-    <circle cy="-20" r="4.8" fill="#2B1545" stroke="#FFDFAC" stroke-width="1.5"/>
+    <g class="pin">
+      <path d="M0 0C-3-4-12-13-12-20A12 12 0 0 1 12-20C12-13 3-4 0 0Z" fill="url(#pin)" stroke="#CC4165"/>
+      <circle cy="-20" r="4.8" fill="#2B1545" stroke="#FFDFAC" stroke-width="1.5"/>
+    </g>
   </g>
 </svg>

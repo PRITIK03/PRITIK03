@@ -1,18 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="263" viewBox="0 0 1000 263" role="img" aria-labelledby="title description">
   <title id="title">Churn detection with per-customer baselines</title>
-  <desc id="description">Illustrative weekly event counts. Customer A stays near 20. Customer B falls from 60 to 20. Both charts use the same scale.</desc>
+  <desc id="description">Illustrative weekly counts on the same scale. Customer A stays near 20 events. Customer B drops from 60 to 20, a decrease of about 67%.</desc>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .series { stroke-dasharray: 100 100; animation: reveal 8s ease-in-out infinite; }
-      .halo { animation: mark 8s ease-out infinite; }
+      .cursor { animation: compare 9s cubic-bezier(.28,0,.62,1) -1s infinite; }
+      .reading { animation: focus 9s ease-in-out -1s infinite; }
+      .halo { animation: mark 9s ease-in-out -1s infinite; }
     }
-    @keyframes reveal {
-      0%, 100% { stroke-dashoffset: 100; opacity: 0; }
-      5% { opacity: 1; }
-      48%, 92% { stroke-dashoffset: 0; opacity: 1; }
-      98% { stroke-dashoffset: 0; opacity: 0; }
+    /* Compare equal weeks even where the second line takes a steeper path. */
+    @keyframes compare {
+      0% { transform: translateX(0); }
+      70%,100% { transform: translateX(400px); }
     }
-    @keyframes mark { 0%,42%,100% { opacity: .24; } 50%,75% { opacity: 1; } }
+    @keyframes focus { 0%,73%,100% { opacity: 0; } 6%,65% { opacity: 1; } }
+    @keyframes mark { 0%,56%,100% { opacity: .3; } 70%,80% { opacity: 1; } }
     @media (max-width: 570px) { text { font-size: 30px; } }
   </style>
   <defs>
@@ -23,8 +24,23 @@
       <stop stop-color="#FF934E" stop-opacity=".34"/><stop offset="1" stop-color="#F72783" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="warning">
-      <stop stop-color="#FFB968"/><stop offset=".84" stop-color="#FF886D"/><stop offset="1" stop-color="#FF519B"/>
+      <stop stop-color="#FFB968"/><stop offset=".87" stop-color="#FF886D"/><stop offset="1" stop-color="#FF519B"/>
     </linearGradient>
+    <linearGradient id="trail">
+      <stop stop-color="#EFFAFF" stop-opacity="0"/><stop offset="1" stop-color="#EFFAFF" stop-opacity=".13"/>
+    </linearGradient>
+    <g id="guide">
+      <rect x="-58" y="60" width="58" height="135" fill="url(#trail)"/>
+      <path d="M0 60V195" stroke="#FFF8EB" opacity=".61" stroke-width="1.7"/>
+    </g>
+    <clipPath id="plots"><rect x="43" y="60" width="410" height="135"/><rect x="547" y="60" width="410" height="135"/></clipPath>
+    <clipPath id="samples">
+      <rect class="cursor" x="43" y="60" width="10" height="135"/>
+      <rect class="cursor" x="547" y="60" width="10" height="135"/>
+    </clipPath>
+    <marker id="week" markerWidth="10" markerHeight="10" refX="5" refY="5" markerUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="3.8" fill="#FFFAEB" stroke="#271637" stroke-width="1.5"/>
+    </marker>
     <!-- Both example series use 2 vertical units per event. -->
     <path id="steady" pathLength="100" d="M48 155L98 157L148 153L198 155L248 149L298 151L348 159L398 155L448 155"/>
     <path id="drop" pathLength="100" d="M552 75L602 73L652 81L702 65L752 73L802 83L852 69L902 75L952 155"/>
@@ -42,13 +58,19 @@
     <text x="453" y="45" text-anchor="end" fill="#68FFDB">20 → 20</text>
     <text x="957" y="45" text-anchor="end" fill="#FFAF75">60 → 20</text>
     <text x="248" y="235" text-anchor="middle">Steady usage</text>
-    <text x="752" y="235" text-anchor="middle">A sudden drop</text>
+    <text x="752" y="235" text-anchor="middle">Down 67%</text>
   </g>
-  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="5" fill="none">
-    <use xlink:href="#steady" stroke="#3F9E90"/>
-    <use xlink:href="#drop" stroke="#C36465"/>
-    <use xlink:href="#steady" class="series" stroke="#68FFDB"/>
-    <use xlink:href="#drop" class="series" stroke="url(#warning)"/>
+  <g class="reading" opacity="0" clip-path="url(#plots)">
+    <g class="cursor">
+      <use xlink:href="#guide" x="48"/><use xlink:href="#guide" x="552"/>
+    </g>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5" fill="none" marker-mid="url(#week)">
+    <use xlink:href="#steady" stroke="#68FFDB"/>
+    <use xlink:href="#drop" stroke="url(#warning)"/>
+  </g>
+  <g class="reading" opacity="0" clip-path="url(#samples)" fill="none" stroke="#FFFAEB" stroke-width="5" stroke-linejoin="round">
+    <use xlink:href="#steady"/><use xlink:href="#drop"/>
   </g>
   <g class="halo">
     <circle cx="448" cy="155" r="14" fill="#68FFDB" opacity=".25"/>
