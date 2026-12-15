@@ -9,6 +9,9 @@
       .output { animation: reply 4s ease-in-out infinite; }
       .layer { animation: lift 8s ease-in-out infinite; }
       .image { animation-delay: -4s; }
+      .embedding { animation: sample 8s ease-in-out infinite; }
+      .pixels { animation: scan 8s linear -4s infinite; }
+      .server-trace { animation: received 4s ease-in-out infinite; }
     }
     @keyframes send {
       0% { stroke-dashoffset: 4; opacity: 0; }
@@ -21,6 +24,20 @@
       100% { stroke-dashoffset: -100; opacity: 0; }
     }
     @keyframes lift { 0%,9%,31%,100% { transform: translateY(0); } 18% { transform: translateY(-7px); } }
+    /* The packet reaches the input features about a second into each route. */
+    @keyframes sample {
+      0%,6%,18%,100% { transform: scaleY(.66); opacity: .68; }
+      11% { transform: scaleY(1.16); opacity: 1; }
+    }
+    @keyframes scan {
+      0%,7% { transform: translateX(-24px); opacity: 0; }
+      9%,12% { opacity: 1; }
+      14%,100% { transform: translateX(24px); opacity: 0; }
+    }
+    @keyframes received {
+      0%,7%,91%,100% { stroke: #491535; }
+      96%,99% { stroke: #FFF9DB; }
+    }
     @media (max-width: 570px) {
       .stage { font-size: 31px; }
       .detail { font-size: 26px; }
@@ -35,7 +52,7 @@
     <radialGradient id="glow"><stop stop-color="#843566" stop-opacity=".37"/><stop offset="1" stop-color="#261935" stop-opacity="0"/></radialGradient>
     <path id="rag" pathLength="100" d="M103 66H415C499 66 482 142 561 142H626"/>
     <path id="cv" pathLength="100" d="M103 215H415C499 215 482 142 561 142H626"/>
-    <path id="out" pathLength="100" d="M626 142H878"/>
+    <path id="out" pathLength="100" d="M626 142H692L705 136L716 147L728 120L740 157L753 132L764 142H878"/>
     <path id="plane" d="M-37 0L0 -18L37 0V5L0 23L-37 5Z"/>
     <path id="top" d="M-37 0L0 -18L37 0L0 18Z"/>
     <g id="chip">
@@ -64,10 +81,21 @@
       <use xlink:href="#cv" class="flow input vision" stroke="#FFE0AA"/>
       <use xlink:href="#out" class="flow output" stroke="#FFE6F8"/>
     </g>
+    <g transform="translate(203 66)">
+      <path class="embedding" stroke="url(#mint)" stroke-width="5" d="M-24-5V5M-16-11V11M-8-6V6M0-17V17M8-10V10M16-14V14M24-4V4"/>
+    </g>
+    <g transform="translate(203 215)">
+      <rect x="-24" y="-18" width="48" height="36" rx="7" fill="#1B1124"/>
+      <g stroke-width="7" stroke-dasharray=".1 10" opacity=".9">
+        <path d="M-15-10H15.5M-15 0H15.5M-15 10H15.5" stroke="#833F57"/>
+        <path d="M-15 10H-14M-5 0H5.5M5-10H15.5" stroke="#FFB761"/>
+      </g>
+      <path class="pixels" d="M0-16V16" stroke="#FFF1B8" stroke-width="3" opacity="0"/>
+    </g>
     <g stroke-width="3">
-      <path stroke="#68FFDB" d="M213 59L221 66L213 73"/>
-      <path stroke="#FFB568" d="M213 208L221 215L213 222"/>
-      <path stroke="#FF90BE" d="M551 135L559 142L551 149M748 135L756 142L748 149"/>
+      <path stroke="#68FFDB" d="M253 59L261 66L253 73"/>
+      <path stroke="#FFB568" d="M253 208L261 215L253 222"/>
+      <path stroke="#FF90BE" d="M551 135L559 142L551 149M793 135L801 142L793 149"/>
     </g>
     <g transform="translate(103 61) skewY(-12)" stroke-width="2">
       <rect x="-14" y="-29" width="42" height="54" rx="5" fill="#08363D" stroke="#34C9B4"/>
@@ -111,7 +139,7 @@
     </g>
     <g transform="translate(878 142)">
       <use xlink:href="#server" y="14"/><use xlink:href="#server" y="-5"/><use xlink:href="#server" y="-24"/>
-      <path d="M-21 -28H-10L-5 -33L3 -20L9 -28H21" stroke="#491535" stroke-width="2.5"/>
+      <path class="server-trace" d="M-21 -28H-10L-5 -33L3 -20L9 -28H21" stroke="#491535" stroke-width="2.5"/>
     </g>
   </g>
   <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">

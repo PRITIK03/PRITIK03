@@ -13,19 +13,40 @@
   }
   @media (prefers-reduced-motion: no-preference) {
     .week { animation: ripple 12s ease-in-out infinite; }
-    .meteor { animation: arc 12s ease-in-out infinite; stroke-dasharray: 11 110; }
+    .meteor { animation: arc 15s ease-in -.5s infinite; }
+    .distant { animation-delay: -8s; }
     .shine { animation: flicker 4.6s ease-in-out infinite alternate; }
+    .faint { animation: flicker 3.7s ease-in-out -3s infinite alternate; }
+    .sunset { animation: sink 24s ease-in-out -6s infinite alternate; }
+    .haze { animation: drift 16s ease-in-out -8s infinite alternate; }
+    .car { animation: commute 20s linear -9s infinite alternate; }
+    .cabin { animation: sway 4s ease-in-out infinite alternate; }
   }
   @keyframes ripple {
     0%,14%,100% { transform: translateY(0); }
     7% { transform: translateY(-7px); }
   }
   @keyframes arc {
-    0% { stroke-dashoffset: 11; opacity: 0; }
-    3%,12% { opacity: .92; }
-    16%,100% { stroke-dashoffset: -100; opacity: 0; }
+    0% { transform: translateX(0); opacity: 0; }
+    3%,9% { opacity: .95; }
+    13%,100% { transform: translateX(-212px); opacity: 0; }
   }
   @keyframes flicker { from { opacity: .32; } to { opacity: .95; } }
+  @keyframes sink { from { transform: translateY(-6px); } to { transform: translateY(12px); } }
+  @keyframes drift { from { transform: translateX(-28px); } to { transform: translateX(32px); } }
+  @keyframes sway { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+  /* Samples of the cable's shallow parabola, relative to its midpoint. */
+  @keyframes commute {
+    0%,6% { transform: translate(-240px,-18px); }
+    17% { transform: translate(-180px,-10.125px); }
+    28% { transform: translate(-120px,-4.5px); }
+    39% { transform: translate(-60px,-1.125px); }
+    50% { transform: translate(0,0); }
+    61% { transform: translate(60px,-1.125px); }
+    72% { transform: translate(120px,-4.5px); }
+    83% { transform: translate(180px,-10.125px); }
+    94%,100% { transform: translate(240px,-18px); }
+  }
 </style>
 <defs>
   <clipPath id="frame"><rect width="1280" height="660" rx="24"/></clipPath>
@@ -46,27 +67,69 @@
     <stop stop-color="#FFF5B1"/><stop offset=".4" stop-color="#FF9A37"/>
     <stop offset=".85" stop-color="#FC3478"/><stop offset="1" stop-color="#FA1C9D"/>
   </linearGradient>
+  <linearGradient id="tail">
+    <stop stop-color="#E2FFFB"/><stop offset=".4" stop-color="#86DFFE" stop-opacity=".62"/>
+    <stop offset="1" stop-color="#B998FF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="mist">
+    <stop stop-color="#FF9B81" stop-opacity="0"/><stop offset=".55" stop-color="#FFD89B"/>
+    <stop offset="1" stop-color="#FF826E" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="paint" x2="0" y2="1">
+    <stop stop-color="#FFB754"/><stop offset=".74" stop-color="#FF695F"/><stop offset="1" stop-color="#CE326E"/>
+  </linearGradient>
   <clipPath id="rays">
     <path d="M810 236H1010V316H810ZM810 319H1010V331H810ZM810 336H1010V346H810ZM810 352H1010V360H810ZM810 369H1010V375H810ZM810 385H1010V389H810Z"/>
   </clipPath>
   <g id="star">
     <path fill="#FFFAD4" d="M0-8L1.6-1.8L7 0L1.6 1.8L0 8L-1.6 1.8L-7 0L-1.6-1.8Z"/>
   </g>
+  <g id="comet">
+    <path fill="url(#tail)" d="M0-1.8L75 0L0 1.8Z"/>
+    <circle r="6" fill="#8DDCFF" opacity=".19"/><circle r="2.6" fill="#FFFCE3"/>
+  </g>
+  <g id="mast" stroke="#211740" stroke-width="3" stroke-linecap="round">
+    <path d="M-6 61L0 0L6 61M-10 0H10M-8 2L0 12L8 2" fill="none"/>
+    <circle r="3" fill="#FFCA79" stroke-width="1.4"/>
+  </g>
 </defs>
 <g clip-path="url(#frame)">
   <rect width="1280" height="660" fill="url(#night)"/>
-  <ellipse cx="908" cy="358" rx="480" ry="179" fill="url(#dusk)"/>
-  <circle cx="910" cy="328" r="82" fill="url(#sun)" clip-path="url(#rays)"/>
-  <path fill="#452674" d="M0 320L65 294L154 340L241 325L359 386L462 356L539 367L626 329L679 343L754 313L892 388L993 359L1073 317L1157 333L1280 278V444H0Z"/>
-  <path fill="#23194D" d="M0 349L64 324L109 341L159 326L364 401L554 384L665 347L796 403L845 374L888 388L960 360L1019 381L1147 314L1190 325L1280 300V466H0Z"/>
-  <path fill="#151030" d="M0 336L121 394L374 386L546 435L715 403L848 414L967 398L1085 357L1155 370L1280 319V504H0Z"/>
-  <g fill="none" stroke-linecap="round">
-    <path stroke="#9785EC" stroke-width="3" d="M35 257h1M105 279h1M206 249h1M288 291h1M351 256h1M447 282h1M577 250h1M644 305h1M768 256h1M1079 278h1M1220 248h1"/>
-    <path class="meteor" pathLength="100" d="M510 222Q401 250 169 323" stroke="#AFFBFF" stroke-width="3" opacity="0"/>
+  <g class="sunset">
+    <ellipse cx="908" cy="358" rx="480" ry="179" fill="url(#dusk)"/>
+    <circle cx="910" cy="328" r="82" fill="url(#sun)" clip-path="url(#rays)"/>
   </g>
+  <g class="haze" fill="url(#mist)" opacity=".46">
+    <path d="M719 299L803 294L824 297L902 299ZM757 305L834 302L870 305Z"/>
+    <path d="M930 321L998 316L1030 319L1126 321ZM954 326L1049 323L1080 326Z"/>
+  </g>
+  <path fill="#452674" d="M0 320L65 294L154 340L241 325L359 386L462 356L539 367L626 329L679 343L754 313L892 388L993 359L1073 317L1157 333L1280 278V444H0Z"/>
+  <path fill="#AA508C" opacity=".55" d="M65 294L154 340L115 330ZM626 329L679 343L646 342ZM754 313L892 388L809 352L794 338ZM1073 317L992 360L1046 339ZM1280 278L1157 333L1235 308Z"/>
+  <path fill="#23194D" d="M0 349L64 324L109 341L159 326L364 401L554 384L665 347L796 403L845 374L888 388L960 360L1019 381L1147 314L1190 325L1280 300V466H0Z"/>
+  <path d="M241 266.5Q497 307.5 753 266.5" fill="none" stroke="#16112F" stroke-width="2.2"/>
+  <use xlink:href="#mast" x="241" y="266.5"/>
+  <use xlink:href="#mast" transform="translate(753 266.5) scale(1 .82)"/>
+  <g transform="translate(497 287)">
+    <g class="car">
+      <rect x="-6" y="-2.5" width="12" height="5" rx="2" fill="#16112F"/>
+      <g class="cabin">
+        <path d="M0 0V8M-9 9H9" stroke="#16112F" stroke-width="3" stroke-linecap="round"/>
+        <rect x="-16" y="9" width="32" height="25" rx="6" fill="url(#paint)" stroke="#1A1131" stroke-width="2"/>
+        <path d="M-12 14H12V24H-12Z" fill="#251843"/>
+        <path d="M-11 15H-6V23H-11ZM-3 15H3V23H-3ZM6 15H11V23H6Z" fill="#FFE4A2"/>
+        <path d="M-11 28H11" stroke="#FFD49A" stroke-width="1.7"/>
+      </g>
+    </g>
+  </g>
+  <path fill="#151030" d="M0 336L121 394L374 386L546 435L715 403L848 414L967 398L1085 357L1155 370L1280 319V504H0Z"/>
+  <path stroke="#9785EC" stroke-linecap="round" stroke-width="3" d="M35 257h1M105 279h1M206 249h1M288 291h1M351 256h1M447 255h1M577 250h1M644 305h1M768 246h1M1079 278h1M1220 248h1"/>
+  <g transform="translate(474 217) rotate(-13)"><use class="meteor" xlink:href="#comet" opacity="0"/></g>
+  <g transform="translate(1217 231) rotate(-21) scale(.83)"><use class="meteor distant" xlink:href="#comet" opacity="0"/></g>
   <g class="shine">
-    <use xlink:href="#star" x="157" y="274"/><use xlink:href="#star" x="553" y="302"/>
-    <use xlink:href="#star" x="715" y="278"/><use xlink:href="#star" x="1157" y="259"/>
+    <use xlink:href="#star" x="157" y="274"/><use xlink:href="#star" x="704" y="248"/>
+  </g>
+  <g class="faint">
+    <use xlink:href="#star" x="529" y="246"/><use xlink:href="#star" x="1157" y="259"/>
   </g>
 
   <!-- Each 20 by 17 step is one day in the projected 53-week calendar. -->

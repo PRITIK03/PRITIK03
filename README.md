@@ -55,7 +55,9 @@ I trained a [dust detector](https://github.com/PRITIK03/Hybrid-VGG16-SVM-Framewo
 <img src="assets/trophy.svg" width="22" height="22" align="middle" alt=""> **First prizes** · KIT Kolhapur & PCCOE Pune<br>
 <img src="assets/medal.svg" width="22" height="22" align="middle" alt=""> **Top-two finalist** · SVERI, Pandharpur
 
-**CodeRush 1.0** · With team InsightMiners, I built a [map of PM₂.₅ and NO₂ levels](https://github.com/PRITIK03/InsightMiners_Coderush-1.0). My [satellite GIS work](https://github.com/PRITIK03/Integrated-Satellite-GIS-Pollution-Detection-and-Alert-System) explores how pollution risk changes over time.
+![A satellite signal travels to a pin on a folded map.](assets/map-trace.svg)
+
+**CodeRush 1.0** · With InsightMiners, I [mapped PM₂.₅ and NO₂ levels](https://github.com/PRITIK03/InsightMiners_Coderush-1.0). My [satellite GIS work](https://github.com/PRITIK03/Integrated-Satellite-GIS-Pollution-Detection-and-Alert-System) explores how pollution risk changes over time.
 
 ## How I build AI systems
 
