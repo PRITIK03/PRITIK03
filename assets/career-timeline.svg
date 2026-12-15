@@ -1,49 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="138" viewBox="0 0 1000 138" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-labelledby="title desc">
   <title id="title">My engineering timeline</title>
-  <desc id="desc">Computer vision in 2024, backend engineering in 2025, then agentic AI and cloud infrastructure in 2026.</desc>
+  <desc id="desc">I started with computer vision in 2024, built backend APIs in 2025 and moved into agentic AI and AWS in 2026.</desc>
   <style>
-    .date { font: 600 21px Consolas, "Liberation Mono", monospace; }
+    text { text-anchor: middle; }
+    .date { font: 600 23px Consolas, "Liberation Mono", monospace; }
     .phase { font: 600 26px "Segoe UI", Arial, sans-serif; fill: #FFF7F2; }
+    @media (max-width: 570px) {
+      .date { font-size: 29px; }
+      .phase { font-size: 31px; }
+    }
     @media (prefers-reduced-motion: no-preference) {
-      .comet { animation: follow 8s ease-in-out infinite; }
+      .comet { animation: follow 9s linear infinite; }
+      .phase { animation: light 9s ease-in-out infinite; }
+      .symbol { animation: lift 9s ease-in-out infinite; }
+      .backend .phase, .backend .symbol { animation-delay: -6s; }
+      .cloud .phase, .cloud .symbol { animation-delay: -3s; }
     }
     @keyframes follow {
-      0% { stroke-dashoffset: 5; opacity: 0; }
-      12%,60% { opacity: 1; }
-      72%,100% { stroke-dashoffset: -100; opacity: 0; }
+      0% { stroke-dashoffset: 4; opacity: 0; }
+      9%,91% { opacity: 1; }
+      100% { stroke-dashoffset: -100; opacity: 0; }
     }
-    @media (max-width: 570px) {
-      .date { font-size: 26px; }
-      .phase { font-size: 30px; }
-    }
+    @keyframes light { 0%,34%,100% { fill: #FFF7F2; } 12%,22% { fill: currentColor; } }
+    @keyframes lift { 0%,34%,100% { transform: translateY(0); } 17% { transform: translateY(-5px); } }
   </style>
   <defs>
     <linearGradient id="route">
       <stop stop-color="#68FFDB" stop-opacity="0"/><stop offset=".17" stop-color="#68FFDB"/>
-      <stop offset=".5" stop-color="#8A93FF"/><stop offset=".83" stop-color="#F092FF"/>
+      <stop offset=".5" stop-color="#C583FF"/><stop offset=".83" stop-color="#FFB758"/>
       <stop offset="1" stop-color="#FFA453" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="sky"><stop stop-color="#62253E"/><stop offset="1" stop-color="#100D1C"/></radialGradient>
+    <path id="track" d="M0 81C235 39 262 126 500 81S758 39 1000 81" pathLength="100"/>
+    <g id="station">
+      <circle r="39" fill="#100D1C" stroke="currentColor" stroke-opacity=".28" stroke-width="1.7"/>
+      <circle r="35" fill="currentColor" opacity=".10"/>
+    </g>
+    <g id="server">
+      <path d="M-25 0L0-11L25 0V8L0 19L-25 8Z" fill="#6D369D" stroke="#F4A8FF" stroke-linejoin="round" stroke-width="1.6"/>
+      <path d="M-25 0L0-11L25 0L0 11Z" fill="#E592FF"/>
+      <path d="M4 13L15 8" stroke="#FFF3DA" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
   </defs>
-  <rect width="1000" height="138" rx="18" fill="#100D1C"/>
-  <ellipse cx="500" cy="61" rx="490" ry="64" fill="url(#sky)" opacity=".48"/>
-  <path d="M0 83Q500 16 1000 83" fill="none" stroke="url(#route)" stroke-width="2.3"/>
-  <path class="comet" d="M0 83Q500 16 1000 83" pathLength="100" fill="none" stroke="#FFFAD8" stroke-dasharray="4 106" stroke-width="3.5" stroke-linecap="round" opacity="0"/>
-  <path d="M0 91Q500 24 1000 91" fill="none" stroke="url(#route)" stroke-dasharray="1 6" opacity=".58"/>
-  <g text-anchor="middle" class="date">
-    <text x="167" y="40" fill="#68FFDB">2024</text>
-    <text x="500" y="30" fill="#FF8DCA">2025</text>
-    <text x="833" y="40" fill="#FFC386">2026</text>
+  <rect width="1000" height="170" rx="20" fill="#100D1C"/>
+  <g fill="none" stroke="url(#route)">
+    <use xlink:href="#track" stroke-width="2.2"/>
+    <use xlink:href="#track" transform="translate(0 162) scale(1 -1)" opacity=".5" stroke-dasharray=".2 .5"/>
+    <use xlink:href="#track" class="comet" stroke="#FFFAD8" stroke-width="4" stroke-dasharray="4 106" stroke-linecap="round" opacity="0"/>
   </g>
-  <g stroke-width="3" stroke="#100D1C">
-    <circle cx="167" cy="64" r="9" fill="#68FFDB"/>
-    <circle cx="500" cy="49.5" r="9" fill="#FD63B3"/>
-    <circle cx="833" cy="64" r="9" fill="#FFA453"/>
+  <g transform="translate(167 81)" color="#68FFDB">
+    <use xlink:href="#station"/>
+    <g class="symbol">
+      <path d="M-25-12V-22H-14M14-22H25V-12M-25 12V22H-14M14 22H25V12" stroke="currentColor" fill="none" stroke-width="3"/>
+      <path d="M-25 0Q0-29 25 0Q0 29-25 0Z" fill="#169FA0" stroke="currentColor" stroke-width="2"/>
+      <circle r="11" fill="#11324C" stroke="currentColor" stroke-width="2"/>
+      <circle r="5" fill="#52EDC9"/><circle cy="-5" cx="4" r="3.2" fill="white"/>
+    </g>
+    <text class="date" y="-50" fill="currentColor">2024</text>
+    <text class="phase" y="68">Computer vision</text>
   </g>
-  <circle cx="833" cy="64" r="14" fill="none" stroke="#FFA453" stroke-width="1.5"/>
-  <g class="phase" text-anchor="middle">
-    <text x="167" y="110">Computer vision</text>
-    <text x="500" y="99">Backend &amp; APIs</text>
-    <text x="833" y="110">Agentic AI &amp; AWS</text>
+  <g transform="translate(500 81)" class="backend" color="#EFA4FF">
+    <use xlink:href="#station"/>
+    <g class="symbol">
+      <use xlink:href="#server" y="8"/><use xlink:href="#server" y="-4"/><use xlink:href="#server" y="-16"/>
+      <path d="M-10-16L-4-19M-10-16L-4-13M10-16L4-19M10-16L4-13M-2-12L2-20" stroke="#351342" stroke-width="2" fill="none"/>
+    </g>
+    <text class="date" y="-50" fill="currentColor">2025</text>
+    <text class="phase" y="68">Backend &amp; APIs</text>
+  </g>
+  <g transform="translate(833 81)" class="cloud" color="#FFB769">
+    <use xlink:href="#station"/>
+    <g class="symbol">
+      <path d="M-15 12C-31 11-30-11-15-11C-10-31 16-30 18-10C31-7 29 12 16 12Z" fill="#AC4058" stroke="currentColor" stroke-width="2.8"/>
+      <path d="M-13 19V3L0-6L13 3V19M0-6V15" fill="none" stroke="#FFE7AD" stroke-width="2.6"/>
+      <g fill="#FFCD63" stroke="#3F122B" stroke-width="2">
+        <circle cx="-13" cy="19" r="5"/><circle cy="15" r="5"/><circle cx="13" cy="19" r="5"/><circle cy="-6" r="5"/>
+      </g>
+    </g>
+    <text class="date" y="-50" fill="currentColor">2026</text>
+    <text class="phase" y="68">Agentic AI &amp; AWS</text>
   </g>
 </svg>

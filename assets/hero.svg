@@ -24,6 +24,16 @@
       #front2 stop:nth-child(2) { animation: iris 8.4s ease-in-out -5.6s infinite; }
       .stream { animation: transfer 8.4s ease-in-out infinite; stroke-dasharray: 3 100; }
       .cursor { animation: breathe 2.6s ease-in-out infinite; }
+      .line { animation: shift 16s ease-in-out infinite; }
+      .search { animation-delay: -12s; }
+      .verify { animation-delay: -8s; }
+      .cite { animation-delay: -4s; }
+    }
+    @keyframes shift {
+      0%,21% { opacity: 1; transform: translateY(0); }
+      24%,95% { opacity: 0; transform: translateY(-8px); }
+      96% { opacity: 0; transform: translateY(8px); }
+      100% { opacity: 1; transform: translateY(0); }
     }
     @keyframes trace {
       0% { stroke-dashoffset: 9; opacity: 0; }
@@ -186,8 +196,22 @@
     </g>
     <g class="prompt" transform="translate(51 55)">
       <path d="M0 -12L7 -5L0 2M12 2H22" fill="none" stroke="#FF905E" stroke-linecap="round" stroke-width="3"/>
-      <text x="37" class="terminal" fill="#FFD4AF" textLength="361" lengthAdjust="spacingAndGlyphs">Every answer owes you a source.</text>
-      <rect x="410" y="-16" width="10" height="19" rx="1" fill="#68FFDB" class="cursor"/>
+      <g class="line">
+        <text x="37" class="terminal" fill="#FFD4AF" textLength="361" lengthAdjust="spacingAndGlyphs">Every answer owes you a source.</text>
+        <rect x="410" y="-16" width="10" height="19" rx="1" fill="#68FFDB" class="cursor"/>
+      </g>
+      <g class="line search" opacity="0">
+        <text x="37" class="terminal" fill="#72FFDB" textLength="312" lengthAdjust="spacingAndGlyphs">Veritas / find the passage</text>
+        <rect x="361" y="-16" width="10" height="19" rx="1" fill="#72FFDB" class="cursor"/>
+      </g>
+      <g class="line verify" opacity="0">
+        <text x="37" class="terminal" fill="#FFA0DC" textLength="300" lengthAdjust="spacingAndGlyphs">Veritas / check the claim</text>
+        <rect x="349" y="-16" width="10" height="19" rx="1" fill="#FFA0DC" class="cursor"/>
+      </g>
+      <g class="line cite" opacity="0">
+        <text x="37" class="terminal" fill="#FFB675" textLength="312" lengthAdjust="spacingAndGlyphs">Veritas / show the sources</text>
+        <rect x="361" y="-16" width="10" height="19" rx="1" fill="#FFB675" class="cursor"/>
+      </g>
     </g>
     <g transform="translate(52 94)">
       <use xlink:href="#name" fill="#E4A8FF" opacity=".2" filter="url(#soft)"/>

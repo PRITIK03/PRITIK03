@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="660" viewBox="0 0 1280 660" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity from $start to $end</title>
+<desc id="desc">$total contributions over $active active days. One building per day. Height and color show contribution activity. Streaks cover this calendar. Language shares use public, non-fork repositories.</desc>
+<style>
+  text { font: 26px "Segoe UI", Arial, sans-serif; fill: #DBD8ED; }
+  .heading { font-size: 32px; font-weight: 700; fill: #FFF9F3; }
+  .amount { font-weight: 700; fill: #FFF9F3; }
+  .number { font-size: 65px; font-weight: 700; letter-spacing: -2px; }
+  .mono { font-family: Consolas, "Liberation Mono", monospace; }
+  @media (max-width: 570px) {
+    text { font-size: 30px; }
+    .heading { font-size: 37px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .week { animation: ripple 12s ease-in-out infinite; }
+    .meteor { animation: arc 12s ease-in-out infinite; stroke-dasharray: 11 110; }
+    .shine { animation: flicker 4.6s ease-in-out infinite alternate; }
+  }
+  @keyframes ripple {
+    0%,14%,100% { transform: translateY(0); }
+    7% { transform: translateY(-7px); }
+  }
+  @keyframes arc {
+    0% { stroke-dashoffset: 11; opacity: 0; }
+    3%,12% { opacity: .92; }
+    16%,100% { stroke-dashoffset: -100; opacity: 0; }
+  }
+  @keyframes flicker { from { opacity: .32; } to { opacity: .95; } }
+</style>
+<defs>
+  <clipPath id="frame"><rect width="1280" height="660" rx="24"/></clipPath>
+  <linearGradient id="night" x2="0" y2="1">
+    <stop stop-color="#100F22"/><stop offset=".31" stop-color="#15102D"/>
+    <stop offset=".54" stop-color="#3F2062"/><stop offset=".68" stop-color="#181335"/>
+    <stop offset="1" stop-color="#0D0C1C"/>
+  </linearGradient>
+  <linearGradient id="rim">
+    <stop stop-color="#39FADA"/><stop offset=".4" stop-color="#845AFF"/>
+    <stop offset=".73" stop-color="#FF498F"/><stop offset="1" stop-color="#FFC16C"/>
+  </linearGradient>
+  <radialGradient id="dusk">
+    <stop stop-color="#FF8650"/><stop offset=".42" stop-color="#FF386A" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#622696" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="sun" x2="0" y2="1">
+    <stop stop-color="#FFF5B1"/><stop offset=".4" stop-color="#FF9A37"/>
+    <stop offset=".85" stop-color="#FC3478"/><stop offset="1" stop-color="#FA1C9D"/>
+  </linearGradient>
+  <clipPath id="rays">
+    <path d="M810 236H1010V316H810ZM810 319H1010V331H810ZM810 336H1010V346H810ZM810 352H1010V360H810ZM810 369H1010V375H810ZM810 385H1010V389H810Z"/>
+  </clipPath>
+  <g id="star">
+    <path fill="#FFFAD4" d="M0-8L1.6-1.8L7 0L1.6 1.8L0 8L-1.6 1.8L-7 0L-1.6-1.8Z"/>
+  </g>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1280" height="660" fill="url(#night)"/>
+  <ellipse cx="908" cy="358" rx="480" ry="179" fill="url(#dusk)"/>
+  <circle cx="910" cy="328" r="82" fill="url(#sun)" clip-path="url(#rays)"/>
+  <path fill="#452674" d="M0 320L65 294L154 340L241 325L359 386L462 356L539 367L626 329L679 343L754 313L892 388L993 359L1073 317L1157 333L1280 278V444H0Z"/>
+  <path fill="#23194D" d="M0 349L64 324L109 341L159 326L364 401L554 384L665 347L796 403L845 374L888 388L960 360L1019 381L1147 314L1190 325L1280 300V466H0Z"/>
+  <path fill="#151030" d="M0 336L121 394L374 386L546 435L715 403L848 414L967 398L1085 357L1155 370L1280 319V504H0Z"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#9785EC" stroke-width="3" d="M35 257h1M105 279h1M206 249h1M288 291h1M351 256h1M447 282h1M577 250h1M644 305h1M768 256h1M1079 278h1M1220 248h1"/>
+    <path class="meteor" pathLength="100" d="M510 222Q401 250 169 323" stroke="#AFFBFF" stroke-width="3" opacity="0"/>
+  </g>
+  <g class="shine">
+    <use xlink:href="#star" x="157" y="274"/><use xlink:href="#star" x="553" y="302"/>
+    <use xlink:href="#star" x="715" y="278"/><use xlink:href="#star" x="1157" y="259"/>
+  </g>
+
+  <!-- Each 20 by 17 step is one day in the projected 53-week calendar. -->
+  <path fill="#241943" stroke="#483165" stroke-width="2" d="M39 475L1099 581L1241 462V474L1099 593L39 487Z"/>
+  <path fill="#14112A" stroke="url(#rim)" stroke-width="2" d="M39 475L180 356L1241 462L1099 581Z"/>
+  <path fill="none" stroke="url(#rim)" opacity=".55" stroke-width="3" d="M39 487L1099 593L1241 474"/>
+  $skyline
+</g>
+<path d="M418 40V196M828 40V196" stroke="#3A304F" stroke-width="2"/>
+<g fill="none" stroke-linejoin="round" stroke-width="3.5" stroke-linecap="round">
+  <path stroke="#58FFDF" d="M44 52L63 42L82 52L63 62ZM44 52V71L63 81L82 71V52M63 62V81" transform="translate(0 -8)"/>
+  <path stroke="#FF9D63" d="M479 34L460 57H474L470 77L493 51H478Z"/>
+  <path stroke="#FF83C2" d="M885 44L873 55L885 66M907 44L919 55L907 66M901 38L891 72"/>
+</g>
+<text class="heading" x="100" y="65">Contributions</text>
+<text class="heading" x="508" y="65">Current streak</text>
+<text class="heading" x="934" y="65">Top languages</text>
+<text class="number" style="fill:#6BFFDB" x="42" y="142">$total</text>
+<text class="number" style="fill:#FFAB6B" x="458" y="142">$current<tspan font-size="34" letter-spacing="0"> days</tspan></text>
+<text x="44" y="191">$repos repos · $stars stars · $forks forks</text>
+<text x="459" y="191">Best $longest d · $active active days</text>
+$languages
+<text class="mono" x="43" y="635">$start — $end</text>
+<text x="965" y="632" text-anchor="end">Less</text>
+$legend
+<text x="1152" y="632">More</text>
+</svg>
