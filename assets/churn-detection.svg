@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="263" viewBox="0 0 1000 263" role="img" aria-labelledby="title description">
-  <title id="title">The same count, two different histories</title>
+  <title id="title">Churn detection with per-customer baselines</title>
   <desc id="description">Illustrative weekly event counts. Customer A stays near 20. Customer B falls from 60 to 20. Both charts use the same scale.</desc>
   <style>
     @media (prefers-reduced-motion: no-preference) {

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="138" viewBox="0 0 1000 138" role="img" aria-labelledby="title desc">
-  <title id="title">My engineering journey</title>
+  <title id="title">My engineering timeline</title>
   <desc id="desc">Computer vision in 2024, backend engineering in 2025, then agentic AI and cloud infrastructure in 2026.</desc>
   <style>
     .date { font: 600 21px Consolas, "Liberation Mono", monospace; }

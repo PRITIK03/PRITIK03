@@ -13,7 +13,7 @@ I build Python services for computer vision and agentic RAG. At **TC Consulting 
 
 ## Experience & education
 
-![2024 · Computer vision → 2025 · Backend and APIs → 2026 · Agentic AI and AWS](assets/journey.svg)
+![2024 · Computer vision → 2025 · Backend and APIs → 2026 · Agentic AI and AWS](assets/career-timeline.svg)
 
 - **TC Consulting Services** · *Oct 2026–present*<br>
   AI/ML intern · I’m designing how teams submit and review AI skills and plugins for an internal catalog.
@@ -32,7 +32,7 @@ I build Python services for computer vision and agentic RAG. At **TC Consulting 
 
 **Two customers logged 20 events this week. Who’s going quiet?** One usually logs 20. The other usually logs 60.
 
-![Illustrative data. Customer A stays near 20 events per week. Customer B drops from 60 to 20.](assets/baselines.svg)
+![Illustrative data. Customer A stays near 20 events per week. Customer B drops from 60 to 20.](assets/churn-detection.svg)
 
 I’d check on **Customer B**. At Sciqus, I replaced a single baseline for everyone with two exponentially weighted moving averages per account. The short one catches sudden changes. The long one tracks what’s normal for that customer.
 
