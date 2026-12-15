@@ -7,7 +7,9 @@
   <img src="assets/discord.svg" alt="Discord username hector._2" width="138" align="middle">
 </p>
 
-I’m an **AI/ML intern at TC Consulting Services**, where I help plan AWS deployments and design approval workflows for internal AI tools. I build Python services for computer vision and agentic RAG. In [Veritas](https://github.com/PRITIK03/veritas-agent), you can follow an answer back to the passages the model used.
+Where did the model get that answer? I built [Veritas](https://github.com/PRITIK03/veritas-agent) to check each reply against the passages it retrieved, list the sources and flag anything it can’t verify.
+
+I build Python services for computer vision and agentic RAG. As an **AI/ML intern at TC Consulting Services**, I help plan AWS deployments and design review workflows for internal AI tools.
 
 ![2024 · Computer vision → 2025 · Backend and APIs → 2026 · Agentic AI and AWS](assets/journey.svg)
 
@@ -25,21 +27,21 @@ I’m an **AI/ML intern at TC Consulting Services**, where I help plan AWS deplo
 </details>
 
 <details>
-<summary><strong>Churn detection</strong> · Is 20 a quiet week?</summary>
+<summary><strong>Churn detection</strong> · Two customers, 20 events each. Who’s going quiet?</summary>
 
-Two customers record 20 events this week. One usually records 20. The other usually records 60. Which account would you check first?
-
-*Illustrative weekly counts using fictional customer data.*
+One account usually logs 20 events a week. The other logs 60. Here’s what the same weekly count looks like against each customer’s history.
 
 ![Illustrative data. Customer A stays near 20 events per week. Customer B drops from 60 to 20.](assets/baselines.svg)
 
-At Sciqus, I switched from a single population baseline to two exponentially weighted moving averages per customer. The short-term average responds quickly to changes. The long-term average tracks the account’s usual activity.
+At Sciqus, I replaced a single baseline for all customers with two exponentially weighted moving averages per account. The short one picks up a sudden drop. The long one tells me what’s normal for that customer.
+
+*The chart uses fictional data.*
 
 </details>
 
 ## Research & competitions
 
-- **[HyperRouteX](https://doi.org/10.1109/CIPHER70417.2026.11523859)** · I co-authored this paper on AI traffic control, presented at CIPHER 2026 at NIT Jalandhar.
+- **[HyperRouteX](https://doi.org/10.1109/CIPHER70417.2026.11523859)** · I co-authored a paper on AI traffic control for CIPHER 2026, held at NIT Jalandhar.
 - **[Remedy AI](https://doi.org/10.1109/ICONAT66879.2025.11362542)** · Our paper on symptom analysis and nutrition guidance appeared in the IEEE ICONAT 2025 proceedings.
 
 I built a [solar panel dust detector](https://github.com/PRITIK03/Hybrid-VGG16-SVM-Framework-for-Automated-Dust-Detection-on-Solar-Panels-Advancing-Energy-Efficiency) using VGG16 features, an SVM and **1,000+ real-world images**. Our utility patent application for monitoring dust and sending cleaning alerts was published in April 2025.
@@ -62,7 +64,7 @@ I built a [solar panel dust detector](https://github.com/PRITIK03/Hybrid-VGG16-S
 
 1. The [router](https://github.com/PRITIK03/veritas-agent/blob/main/app/graph/router.py) picks the local FAISS index or web search.
 2. The [verifier](https://github.com/PRITIK03/veritas-agent/blob/main/app/graph/grounding.py) checks the draft against the passages it found. Empty results, timeouts and ambiguous verdicts all fail the check.
-3. The [LangGraph pipeline](https://github.com/PRITIK03/veritas-agent/blob/main/app/graph/pipeline.py) allows one more retrieval attempt before returning the answer and its verdict.
+3. If the check fails, the [LangGraph pipeline](https://github.com/PRITIK03/veritas-agent/blob/main/app/graph/pipeline.py) retries retrieval once. If the second check fails too, the answer stays **unverified**.
 
 </details>
 

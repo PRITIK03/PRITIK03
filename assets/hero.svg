@@ -50,7 +50,13 @@
       <stop stop-color="#FFFFFF"/><stop offset=".51" stop-color="#FFF9F3"/><stop offset="1" stop-color="#FFD9C7"/>
     </linearGradient>
     <radialGradient id="sky">
-      <stop stop-color="#3C1D4B"/><stop offset=".46" stop-color="#28142D"/><stop offset="1" stop-color="#100D1C" stop-opacity="0"/>
+      <stop stop-color="#512461"/><stop offset=".46" stop-color="#301640"/><stop offset="1" stop-color="#100D1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bounce">
+      <stop stop-color="#00F5D4" stop-opacity=".26"/><stop offset="1" stop-color="#0C75DB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rim">
+      <stop stop-color="#FF6242" stop-opacity=".29"/><stop offset="1" stop-color="#F42170" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="signal">
       <stop stop-color="#FF5282" stop-opacity="0"/><stop offset=".39" stop-color="#FF8274"/>
@@ -151,7 +157,9 @@
   <g clip-path="url(#panel)">
     <rect width="1120" height="386" fill="#100D1C"/>
     <ellipse cx="904" cy="171" rx="507" ry="340" fill="url(#sky)"/>
-    <use xlink:href="#flow" stroke="url(#signal)" stroke-width="1.3" opacity=".22"/>
+    <ellipse cx="765" cy="269" rx="191" ry="154" fill="url(#bounce)"/>
+    <ellipse cx="997" cy="128" rx="189" ry="195" fill="url(#rim)"/>
+    <use xlink:href="#flow" stroke="url(#signal)" stroke-width="1.3" opacity=".32"/>
     <use xlink:href="#data" stroke="url(#signal)" stroke-width="1.6" fill="none" opacity=".56"/>
     <use xlink:href="#data" class="stream" stroke="#FFC489" stroke-width="3" stroke-linecap="round" fill="none" opacity="0"/>
     <use xlink:href="#point" x="649" y="306" color="#FF8263"/>
@@ -185,7 +193,7 @@
       <use xlink:href="#name" fill="#E4A8FF" opacity=".2" filter="url(#soft)"/>
       <rect width="604" height="184" fill="url(#ink)" mask="url(#wordmark)"/>
     </g>
-    <text x="50" y="335" class="roles wide" fill="#D9E6FD"><tspan fill="#68FFDB">AI Engineer</tspan><tspan fill="#FF9C64">  |  </tspan>LLM &amp; RAG Systems<tspan fill="#FF6F9B">  |  </tspan>Backend Architect</text>
+    <text x="50" y="335" class="roles wide" textLength="555" lengthAdjust="spacingAndGlyphs" fill="#D9E6FD"><tspan fill="#68FFDB">AI Engineer</tspan><tspan fill="#FF9C64">  |  </tspan>LLM &amp; RAG Systems<tspan fill="#FF6F9B">  |  </tspan>Backend Architect</text>
     <text class="roles compact" fill="#D9E6FD"><tspan x="51" y="312" fill="#00F5D4">AI Engineer</tspan><tspan x="51" y="354">LLM &amp; RAG Systems | Backend Architect</tspan></text>
   </g>
   <rect x="1" y="1" width="1118" height="384" rx="21" stroke="#CAA3E1" stroke-opacity=".17" stroke-width="2" fill="none"/>
