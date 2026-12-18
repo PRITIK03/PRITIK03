@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="660" viewBox="0 0 1280 660" role="img" aria-labelledby="title desc">
-<title id="title">GitHub activity from 14 Dec 2025 to 17 Dec 2026</title>
+<title id="title">GitHub activity from 14 Dec 2025 to 18 Dec 2026</title>
 <desc id="desc">1,206 contributions over 325 active days. One building per day. Height and color show contribution activity. Streaks cover this calendar. Language shares use public, non-fork repositories.</desc>
 <style>
   text { font: 26px "Segoe UI", Arial, sans-serif; fill: #DBD8ED; }
@@ -248,7 +248,7 @@
 <g class="week" style="animation-delay:-6.365s"><use xlink:href="#t1" x="1160" y="454"/><use xlink:href="#t1" x="1140" y="471"/><use xlink:href="#t1" x="1120" y="488"/><use xlink:href="#t1" x="1100" y="505"/><use xlink:href="#t6" x="1080" y="522"/><use xlink:href="#t1" x="1060" y="539"/><use xlink:href="#t1" x="1040" y="556"/></g>
 <g class="week" style="animation-delay:-6.250s"><use xlink:href="#t1" x="1180" y="456"/><use xlink:href="#t1" x="1160" y="473"/><use xlink:href="#t1" x="1140" y="490"/><use xlink:href="#t1" x="1120" y="507"/><use xlink:href="#t1" x="1100" y="524"/><use xlink:href="#t1" x="1080" y="541"/><use xlink:href="#t3" x="1060" y="558"/></g>
 <g class="week" style="animation-delay:-6.135s"><use xlink:href="#t1" x="1200" y="458"/><use xlink:href="#t1" x="1180" y="475"/><use xlink:href="#t1" x="1160" y="492"/><use xlink:href="#t1" x="1140" y="509"/><use xlink:href="#t9" x="1120" y="526"/><use xlink:href="#t4" x="1100" y="543"/><use xlink:href="#t1" x="1080" y="560"/></g>
-<g class="week" style="animation-delay:-6.020s"><use xlink:href="#t5" x="1220" y="460"/><use xlink:href="#t1" x="1200" y="477"/><use xlink:href="#t1" x="1180" y="494"/><use xlink:href="#t6" x="1160" y="511"/><use xlink:href="#t0" x="1140" y="528"/></g>
+<g class="week" style="animation-delay:-6.020s"><use xlink:href="#t5" x="1220" y="460"/><use xlink:href="#t1" x="1200" y="477"/><use xlink:href="#t1" x="1180" y="494"/><use xlink:href="#t6" x="1160" y="511"/><use xlink:href="#t0" x="1140" y="528"/><use xlink:href="#t0" x="1120" y="545"/></g>
 </g>
 <path d="M418 40V196M828 40V196" stroke="#3A304F" stroke-width="2"/>
 <g fill="none" stroke-linejoin="round" stroke-width="3.5" stroke-linecap="round">
@@ -260,13 +260,13 @@
 <text class="heading" x="508" y="65">Current streak</text>
 <text class="heading" x="934" y="65">Top languages</text>
 <text class="number" style="fill:#6BFFDB" x="42" y="142">1,206</text>
-<text class="number" style="fill:#FFAB6B" x="458" y="142">207<tspan font-size="34" letter-spacing="0"> days</tspan></text>
+<text class="number" style="fill:#FFAB6B" x="458" y="142">0<tspan font-size="34" letter-spacing="0"> days</tspan></text>
 <text x="44" y="191">32 repos · 5 stars · 7 forks</text>
 <text x="459" y="191">Best 207 d · 325 active days</text>
 <text x="873" y="109">Python</text><path d="M1067 100h83" stroke="#352D50" stroke-width="9"/><path d="M1067 100h32.80" stroke="#4BFFDB" stroke-width="9"/><text x="1239" y="109" text-anchor="end" class="amount">39.5%</text>
 <text x="873" y="152">TypeScript</text><path d="M1067 143h83" stroke="#352D50" stroke-width="9"/><path d="M1067 143h16.02" stroke="#FF4D9D" stroke-width="9"/><text x="1239" y="152" text-anchor="end" class="amount">19.3%</text>
 <text x="873" y="195">JavaScript</text><path d="M1067 186h83" stroke="#352D50" stroke-width="9"/><path d="M1067 186h14.41" stroke="#FFAA45" stroke-width="9"/><text x="1239" y="195" text-anchor="end" class="amount">17.4%</text>
-<text class="mono" x="43" y="635">14 Dec 2025 — 17 Dec 2026</text>
+<text class="mono" x="43" y="635">14 Dec 2025 — 18 Dec 2026</text>
 <text x="965" y="632" text-anchor="end">Less</text>
 <rect x="986" y="611" width="23" height="23" rx="5" fill="#383567"/><rect x="1016" y="611" width="23" height="23" rx="5" fill="#8864FF"/><rect x="1046" y="611" width="23" height="23" rx="5" fill="#FF4D9D"/><rect x="1076" y="611" width="23" height="23" rx="5" fill="#FFAA45"/><rect x="1106" y="611" width="23" height="23" rx="5" fill="#4BFFDB"/>
 <text x="1152" y="632">More</text>
