@@ -261,7 +261,7 @@
 <text class="heading" x="934" y="65">Top languages</text>
 <text class="number" style="fill:#6BFFDB" x="42" y="142">1,207</text>
 <text class="number" style="fill:#FFAB6B" x="458" y="142">1<tspan font-size="34" letter-spacing="0"> days</tspan></text>
-<text x="44" y="191">32 repos · 5 stars · 7 forks</text>
+<text x="44" y="191">32 repos · 6 stars · 7 forks</text>
 <text x="459" y="191">Best 207 d · 326 active days</text>
 <text x="873" y="109">Python</text><path d="M1067 100h83" stroke="#352D50" stroke-width="9"/><path d="M1067 100h32.80" stroke="#4BFFDB" stroke-width="9"/><text x="1239" y="109" text-anchor="end" class="amount">39.5%</text>
 <text x="873" y="152">TypeScript</text><path d="M1067 143h83" stroke="#352D50" stroke-width="9"/><path d="M1067 143h16.02" stroke="#FF4D9D" stroke-width="9"/><text x="1239" y="152" text-anchor="end" class="amount">19.3%</text>
